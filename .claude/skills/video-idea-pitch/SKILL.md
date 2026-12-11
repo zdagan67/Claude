@@ -29,9 +29,12 @@ Use whatever exists, in this order:
    Also read the newest `research/trends/forecast-*.md` (from `tiktok-trend-forecast`).
    A high-confidence trend still inside its window is a strong candidate. Score its
    **Proof** from the forecast's evidence, and its **Gap** as high if it's early.
-2. **Videos the user points to:** links, screenshots or notes they give you about
+2. **Your audience's questions:** the newest `outreach/comments-*.md` (from
+   `community-listener`) and any video-reply ideas in `outreach/replies-*.md`. A
+   question many viewers asked is strong proof of demand.
+3. **Videos the user points to:** links, screenshots or notes they give you about
    specific videos (what's shown, the caption, hashtags, sound).
-3. **Red Tie Dad's own past videos and stats,** if the user shares them.
+4. **Red Tie Dad's own past videos and stats,** if the user shares them.
 
 If none of that exists, say so. Ask the user to run a research skill or paste a few
 top videos. If they want an idea anyway, give one and label it **"not backed by

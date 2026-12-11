@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Red Tie Dad studio</title>
-<meta name="claude:search" content="A control panel for running a TikTok channel's Claude skills. It shows the weekly production loop as a flow of steps, one-click copy buttons for every command, the team of skills grouped by role, a Monday and Thursday rhythm, a setup checklist, and a box to paste the production board as a table. White, charcoal and red, like a dress shirt and tie.">
+<meta name="claude:search" content="A control panel for running a TikTok channel's Claude skills, for content and outreach. It shows the weekly production loop as a flow of steps, one-click copy buttons for every command, the team of skills grouped by role, a Monday and Thursday rhythm, a setup checklist, and a box to paste the production board as a table. White, charcoal and red, like a dress shirt and tie.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -134,7 +134,7 @@ footer{color:var(--soft);font-size:13px}
 <section class="band" style="background:var(--card)">
 <div class="wrap">
 <h2>Your weekly rhythm</h2>
-<p class="lede">Two runs a week keeps the trend data fresh. Reviews happen 2 and 7 days after each post.</p>
+<p class="lede">Three short runs a week: Monday for content, Wednesday for outreach, Thursday for trends. Reviews happen 2 and 7 days after each post.</p>
 <div class="week" id="week"></div>
 </div>
 </section>
@@ -142,7 +142,7 @@ footer{color:var(--soft);font-size:13px}
 <section class="band">
 <div class="wrap">
 <h2>The team</h2>
-<p class="lede">Eleven skills in four groups. The project manager and the performance reviewer have equal authority, and the reviewer's binding rules apply to everyone.</p>
+<p class="lede">Twenty skills in five groups. The project manager and the performance reviewer have equal authority, and the reviewer's binding rules apply to everyone.</p>
 <div class="classes" id="classes"></div>
 </div>
 </section>
@@ -196,19 +196,23 @@ const cmds=[
  ['Trend forecast','Run the trend forecast.','tiktok-trend-forecast',1,'What is rising in conservative politics, virtue and parenthood.'],
  ['Hooks, captions and sounds','Run the caption and sound research skills on the same 200 videos.','tiktok-caption-research + tiktok-sound-research',1,'Shares one collection, so videos are visited once.'],
  ['Top videos by views','Run the niche research skill.','tiktok-niche-research',1,'About 100 top videos and why they worked.'],
+ ['Run outreach','Outreach manager, plan the week.','outreach-manager',0,'Comment replies first, then this week\u2019s approved messages for you to send.'],
+ ['Go through my comments','Read my comments and draft replies.','community-listener + reply-writer',1,'Top questions become video ideas. You post the replies.'],
+ ['Log what I sent','I sent these messages: \u2026','relationship-tracker',0,'Keeps follow-ups and results on track.'],
  ['Just a pitch','Pitch my next video.','video-idea-pitch',0,'An idea with hook, script, caption and hashtags.'],
  ['Poke holes in it','Argue against that video idea.','video-idea-critic',0,'The strongest honest case against.'],
  ['Neutral read','Give me the objective read on that idea.','video-idea-objective',0,'Verified, disputed and unknown, plus a test.']
 ];
 document.getElementById('cmds').innerHTML=cmds.map(([t,say,sk,web,note],i)=>`<div class="c"><h3>${t}</h3><p class="tag">${note}</p><div class="say"><code>${say}</code><button data-copy="${say.replace(/"/g,'&quot;')}">Copy</button></div><p class="tag ${web?'web':''}">${web?'Needs Chrome · ':''}${sk}</p></div>`).join('');
 
-const week=[['Mon','Full run: reviews, trends, research if stale, next video',1],['Tue','Film this week’s video'],['Wed','Post it. Send the link',],['Thu','Trends plus due reviews',1],['Fri','2-day review if you posted Wed'],['Sat','Rest'],['Sun','Rest']];
+const week=[['Mon','Full run: reviews, trends, research if stale, next video',1],['Tue','Film this week’s video'],['Wed','Post it. Outreach: replies and messages',1],['Thu','Trends plus due reviews',1],['Fri','2-day review if you posted Wed'],['Sat','Rest'],['Sun','Rest']];
 document.getElementById('week').innerHTML=week.map(([d,t,on])=>`<div class="day ${on?'on':''}"><b>${d}</b>${t}</div>`).join('');
 
 const classes=[
  ['Research','Needs Chrome',[['Niche research','tiktok-niche-research'],['Sound research','tiktok-sound-research'],['Caption research','tiktok-caption-research'],['Trend forecast','tiktok-trend-forecast']]],
  ['Ideas','Works anywhere',[['Pitch','video-idea-pitch'],['Critic','video-idea-critic'],['Objective read','video-idea-objective']]],
  ['Decision','Equal authority',[['Project manager','video-project-manager'],['Performance reviewer','video-performance-review']]],
+ ['Outreach','Claude drafts, you send',[['Community listener','community-listener'],['Reply writer','reply-writer'],['Collaborator scout','collaborator-scout'],['Opportunity scout','opportunity-scout'],['Outreach writer','outreach-writer'],['Media kit builder','media-kit-builder'],['Outreach critic','outreach-critic'],['Outreach manager','outreach-manager'],['Relationship tracker','relationship-tracker']]],
  ['Operations','Runs the schedule',[['Director of Production','director-of-production'],['Browsing guide','shared/tiktok-browsing.md']],1]
 ];
 document.getElementById('classes').innerHTML=classes.map(([h,sub,items,lead])=>`<div class="cls ${lead?'lead':''}"><h3>${h}</h3><p class="tag">${sub}</p><ul>${items.map(([n,c])=>`<li>${n}<br><code>${c}</code></li>`).join('')}</ul></div>`).join('');
@@ -221,7 +225,7 @@ const bar=()=>{const n=sEl.querySelectorAll('input:checked').length;document.get
 sEl.addEventListener('change',e=>{done[e.target.id]=e.target.checked;try{localStorage.setItem('rtd-setup',JSON.stringify(done))}catch(x){}bar()});
 bar();
 
-const folders=[['.claude/skills/','All eleven skills, the browsing guide and the README'],['research/','Collections, research reports, trend snapshots'],['ideas/','Each pitch with its critique, objective read and PM decision'],['performance/','The review log, lessons and binding rules'],['production/','The Director’s board'],['dashboard/','This page']];
+const folders=[['.claude/skills/','All twenty skills, the shared guides and the README'],['research/','Collections, research reports, trend snapshots'],['ideas/','Each pitch with its critique, objective read and PM decision'],['performance/','The review log, lessons and binding rules'],['outreach/','Comments, prospects, drafts, the tracker and outreach rules'],['production/','The Director’s board'],['dashboard/','This page']];
 document.getElementById('folders').innerHTML=folders.map(([f,t])=>`<div><code>${f}</code>${t}</div>`).join('');
 
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copy);const o=b.textContent;b.textContent='Copied';b.classList.add('copied');setTimeout(()=>{b.textContent=o;b.classList.remove('copied')},1400)}catch(x){b.textContent='Select and copy'}});

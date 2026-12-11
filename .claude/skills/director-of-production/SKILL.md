@@ -28,6 +28,8 @@ Don't settle it quietly.
 | `tiktok-caption-research` | Captions, hooks, hashtags | yes |
 | `video-project-manager` | Runs pitch → critic → objective, then approves the filming brief | no |
 | `video-performance-review` | 2-day and 7-day reviews; writes the binding rules | optional (TikTok Studio) |
+| `outreach-manager` | Runs the outreach team (listener, replies, scouts, writer, critic) and approves the week's messages | partly |
+| `relationship-tracker` | Logs outreach and writes the outreach binding rules | no |
 
 Browser steps follow `.claude/skills/shared/tiktok-browsing.md`.
 
@@ -74,8 +76,11 @@ Do these in order. Skip any step that isn't due, and say that you skipped it.
 5. **Next video:** if no approved brief is waiting to be filmed, run
    `video-project-manager`. If one is already waiting, don't make another. Remind the
    user to film it instead. At most **2 approved, unfilmed briefs** at a time.
-6. **Update the board** and save it.
-7. **Brief the user** (below).
+6. **Outreach** (the Wednesday run, or any run where it's due): run `outreach-manager`. It
+   puts replying to comments first, and holds off on new outreach until there are 5 posted
+   videos. Ask `relationship-tracker` for follow-ups due.
+7. **Update the board** and save it.
+8. **Brief the user** (below).
 
 If a browser skill can't run (Claude in Chrome isn't connected, or there's a CAPTCHA
 the user isn't around to solve), carry on with the rest. Mark the step as
@@ -90,6 +95,8 @@ Keep it to one screen:
 - **Results:** each review that ran, in one line: beat, met or missed, and the
   lesson.
 - **New rules:** any binding rule the performance reviewer added.
+- **Outreach:** replies to post, messages to send (from the outreach manager's
+  "Send these" list), follow-ups due, and any collab results.
 - **Trends to watch:** the forecast's top 2–3, each with its posting window.
 - **What ran and what was skipped,** and why, plus any blockers.
 - **Your to-do list,** in order. For example: film and post the video, send the link,
@@ -100,8 +107,8 @@ Keep it to one screen:
 
 Offer to set up the rhythm, using whichever the session has: a recurring
 scheduled task, or `send_later` reminders.
-- **Monday and Thursday:** "Director, run the week". Monday is the full run, and
-  Thursday is the trend forecast plus any due reviews.
+- **Monday, Wednesday and Thursday:** "Director, run the week". Monday is the full run,
+  Wednesday is outreach, and Thursday is the trend forecast plus any due reviews.
 - **2 days and 7 days after each posting date:** the review reminders.
 
 Ask before creating any schedule. Set only what the user agrees to.

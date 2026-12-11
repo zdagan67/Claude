@@ -37,12 +37,28 @@ Each idea is saved in `ideas/YYYY-MM-DD-<slug>.md` with three sections:
 | `video-project-manager` | Runs pitch → critic → objective, then decides. Approve: a filming brief for you. Revise: the pitch is redone from the critique and reviewed again (3 rounds max). |
 | `video-performance-review` | Same authority as the PM. Reviews each posted video at 2 and 7 days against the brief, and writes lessons and **binding rules** to `performance/lessons.md`. Every other skill reads them first, and the PM can't approve a pitch that breaks one. |
 
+## Class 5: Outreach (Claude drafts, you send)
+
+| Skill | Role |
+|---|---|
+| `community-listener` | Reads comments on your videos: top questions, replies to make, trolls to ignore |
+| `reply-writer` | Drafts warm replies and video-reply ideas for you to post |
+| `collaborator-scout` | Finds and scores creators with the same values to collab with |
+| `opportunity-scout` | Podcasts, local press, groups, seasonal roundups, Reels and Shorts |
+| `outreach-writer` | Personal DMs and pitches, plus one follow-up each |
+| `media-kit-builder` | Your one-page media kit, with real numbers only |
+| `outreach-critic` | Checks every draft for honesty, tone, length and the rules |
+| `outreach-manager` | Same authority as the PM: picks targets, caps volume, approves and hands you "Send these" |
+| `relationship-tracker` | Same authority as the reviewer: logs everything and writes the outreach binding rules |
+
+Rules for the whole team: [`shared/outreach-rules.md`](shared/outreach-rules.md). Files go in `outreach/`.
+
 ## Class 4: Operations
 
 | Skill | Role |
 |---|---|
 | `director-of-production` | Runs everything with one command: due reviews first, then the trend forecast and research refresh (when stale), then the project manager. Keeps `production/board.md` and gives you one weekly briefing with a to-do list. Decides what runs and when, but never overrules the PM or the binding rules. |
 
-**One command:** *"Director, run the week."* (Monday is the full run, Thursday is trends plus any due reviews.)
+**One command:** *"Director, run the week."* (Monday is the full run, Wednesday is outreach, Thursday is trends plus any due reviews.)
 
 Typical flow: research → *"Project manager, decide my next video."* → film and post → *"Review my video"* at 2 days and 7 days → the lessons feed the next research and decision.
