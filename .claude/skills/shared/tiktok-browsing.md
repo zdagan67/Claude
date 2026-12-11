@@ -1,7 +1,7 @@
 # Shared guide: browsing TikTok with Claude in Chrome
 
 Used by `tiktok-niche-research`, `tiktok-sound-research`,
-`tiktok-caption-research` and `video-performance-review`. Read the whole guide
+`tiktok-caption-research`, `tiktok-trend-forecast` and `video-performance-review`. Read the whole guide
 before the first TikTok step.
 
 ## One-time setup (the user does this once)

@@ -26,6 +26,9 @@ Use whatever exists, in this order:
 1. **Research files** in the repository or the conversation: the outputs of
    `tiktok-niche-research`, `tiktok-sound-research` and `tiktok-caption-research`
    (`research/tiktok-*-YYYY-MM-DD.xlsx` / `.csv` and their reports). Use the newest of each.
+   Also read the newest `research/trends/forecast-*.md` (from `tiktok-trend-forecast`).
+   A high-confidence trend still inside its window is a strong candidate. Score its
+   **Proof** from the forecast's evidence, and its **Gap** as high if it's early.
 2. **Videos the user points to:** links, screenshots or notes they give you about
    specific videos (what's shown, the caption, hashtags, sound).
 3. **Red Tie Dad's own past videos and stats,** if the user shares them.

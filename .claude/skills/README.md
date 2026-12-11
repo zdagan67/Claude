@@ -17,6 +17,7 @@ Research output goes in `research/`, ideas in `ideas/`, results in `performance/
 | `tiktok-niche-research` | Top ~100 videos in the niche by views, and why they worked |
 | `tiktok-sound-research` | The sounds and spoken content of 200 "most relevant" videos |
 | `tiktok-caption-research` | The captions, hooks and hashtags of 200 "most relevant" videos |
+| `tiktok-trend-forecast` | Snapshots TikTok's official trend pages twice a week and flags what's rising in conservative politics, virtue and parenthood, with a Red Tie Dad angle for each. Official pages only, no scrapers. |
 
 ## Class 2: Ideas (works anywhere, reads the research files)
 

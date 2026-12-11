@@ -42,7 +42,8 @@ If the files don't exist yet, no video has been reviewed. Say so and carry on.
 
 Read the newest `tiktok-niche-research`, `tiktok-sound-research` and
 `tiktok-caption-research` files (`research/tiktok-*-YYYY-MM-DD.xlsx` / `.csv` and their
-reports), plus any videos or stats the user has shared. Note their dates and sample
+reports), the newest trend forecast (`research/trends/forecast-*.md`; check that a trend
+pitch is still inside its posting window), plus any videos or stats the user has shared. Note their dates and sample
 sizes. If there's no research, tell the user. If they still want to go ahead, carry
 on, and mark every decision **"not backed by research"**.
 
