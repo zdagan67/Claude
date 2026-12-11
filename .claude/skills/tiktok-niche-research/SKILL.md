@@ -20,17 +20,13 @@ exist (written by `video-performance-review`). **Binding rules** there are
 mandatory, and **lessons** are strong guidance. The account's own baselines beat
 the niche's typical numbers. In the report, compare the niche's top videos with Red Tie Dad's own results, and search more deeply on the topics and formats the lessons flag.
 
-## 0. Check what you can reach
+## 0. Connect to TikTok
 
-This needs a real browser. Use, in order of preference:
-
-1. **Claude in Chrome** (`mcp__claude-in-chrome__*`) or the **built-in browser**
-   (`mcp__Claude_Browser__*`). Read the matching browser skill before the first step.
-2. **No browser:** fall back to web search (step 2b). Tell the user up front that
-   the results will be partial and the view counts may be out of date, and that they'll
-   get a full list by running this from the Claude desktop app with Claude in Chrome.
-3. **Neither:** stop and tell the user what's needed. Don't invent videos, creators,
-   links or view counts.
+**Read `.claude/skills/shared/tiktok-browsing.md` in full first.** It covers the
+one-time setup, loading the Claude in Chrome tools, where everything is on
+TikTok's pages, the shared collection file, pacing, safety rules and where results
+are saved. Follow its "Start of every run" steps. If Claude in Chrome isn't
+connected, stop and send the user to its setup section. Without it, you may still use the web-search fallback (step 2b), but say clearly that it's partial.
 
 ## Rules
 
@@ -71,7 +67,7 @@ Use these hashtags and phrases, and add any good ones you discover along the way
    **All time**. Collect the top ~15–20 results per term.
 3. Open each candidate's page to read its exact numbers: views (play count), likes,
    comments, shares, posting date, length.
-4. Aim for **~200 candidates**, then remove duplicates and anything off-topic
+4. Save candidates to the shared collection file as you go (see the guide). Aim for **~200 candidates**, then remove duplicates and anything off-topic
    (off-topic means not about manhood, fatherhood, character, life skills or values).
 
 ## 2b. Collecting without a browser (fallback)
@@ -127,4 +123,4 @@ Using the full list, work out:
 3. Note the limits: the date you collected, that numbers change, and that this is a
    sample of public results, not TikTok's official ranking.
 
-Ask the user whether to save the files in the repository or just send them.
+Save everything in `research/` (see the shared guide), send the user the report, and offer to commit and push.

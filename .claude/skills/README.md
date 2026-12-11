@@ -1,6 +1,16 @@
 # Red Tie Dad skills
 
-## Class 1: Research (needs a browser: Claude desktop app + Claude in Chrome)
+## Setup for the TikTok skills (once, on your computer)
+
+1. Install the **Claude desktop app** and the **Claude in Chrome** extension, and sign in to both.
+2. In the extension, allow `tiktok.com`, `www.tiktok.com` and `ads.tiktok.com`.
+3. Open this repository in the desktop app.
+4. Optional: sign in to TikTok in Chrome (needed only so the performance reviewer can read your TikTok Studio).
+
+Full details and the browsing rules are in [`shared/tiktok-browsing.md`](shared/tiktok-browsing.md).
+Research output goes in `research/`, ideas in `ideas/`, results in `performance/`.
+
+## Class 1: Research (needs Claude in Chrome)
 
 | Skill | What it does |
 |---|---|

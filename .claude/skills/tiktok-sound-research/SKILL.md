@@ -37,13 +37,13 @@ transcribe them: that breaks TikTok's terms, and the same goes for third-party
 downloaders or scrapers. If the user wants a full transcript of one video, they can
 play it and paste in the words, or ask the creator.
 
-## 0. Check what you can reach
+## 0. Connect to TikTok
 
-Needs a browser: **Claude in Chrome** (`mcp__claude-in-chrome__*`) or the
-**built-in browser** (`mcp__Claude_Browser__*`). Read the matching browser skill
-first. With no browser, stop. Tell the user this skill needs the Claude desktop app
-with Claude in Chrome, and offer the `tiktok-niche-research` skill's web-search
-fallback instead. Never invent sounds, quotes or numbers.
+**Read `.claude/skills/shared/tiktok-browsing.md` in full first.** It covers the
+one-time setup, loading the Claude in Chrome tools, where everything is on
+TikTok's pages, the shared collection file, pacing, safety rules and where results
+are saved. Follow its "Start of every run" steps. If Claude in Chrome isn't
+connected, stop and send the user to its setup section.
 
 ## Rules
 
@@ -75,6 +75,8 @@ Note the date, the region shown, and whether you were logged in, since all three
 change what "most relevant" returns.
 
 ## 2. Record for each video
+
+Write each video to the shared collection file `research/collection-YYYY-MM-DD.csv` first (reuse today's or yesterday's if it exists; see the guide), then fill in this skill's own columns in its spreadsheet.
 
 | Field | Notes |
 |---|---|
@@ -120,4 +122,4 @@ pacing or hook structure, never their message.
    - when to talk with no music and when to add a quiet music bed
    - 5 sound or music styles to use, and 3 to avoid
    - 10 opening lines to try, in the brand's voice
-3. Ask whether to save the files in the repository or just send them.
+3. Save everything in `research/` (see the shared guide), send the user the report, and offer to commit and push.

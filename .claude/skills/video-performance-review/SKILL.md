@@ -51,12 +51,28 @@ _Last updated: YYYY-MM-DD, after N videos_
 
 ## Getting the numbers
 
-This skill can't log into TikTok. Ask the user to open **TikTok Studio →
-Analytics → the video** and read off, or screenshot:
-views, average watch time, watched the full video (%), likes, comments, shares,
-saves, new followers, traffic sources (For You, profile, search, following), and the
-retention graph: where viewers drop off. Use only the numbers they give you. If
-one is missing, leave it blank. Never estimate it.
+**Option A: read them yourself (Claude in Chrome, the user logged in to TikTok).**
+1. Read `.claude/skills/shared/tiktok-browsing.md` and follow its "Start of every
+   run" steps.
+2. **Ask the user first:** "OK for me to open your TikTok Studio and read this
+   video's analytics? I'll only read, never change anything." Go ahead only on a yes.
+3. Open `https://www.tiktok.com/tiktokstudio`, go to the video's analytics (Posts →
+   the video → View analytics, or Analytics → Content), and read: views, average
+   watch time, watched the full video (%), likes, comments, shares, saves, new
+   followers, traffic sources (For You, profile, search, following), and the
+   retention graph: where viewers drop off, read as % still watching at
+   about 1 s, 3 s, the halfway point and the end.
+4. **Strictly read only** in Studio: never edit, delete, pin, make private, reply
+   to comments, boost or promote a post, or touch settings. If you don't know what
+   a button does, don't click it.
+5. Tell the user which numbers you read, so they can check them.
+
+**Option B: the user reads them.** If there's no browser, the user isn't logged in, or
+they say no: ask them to open **TikTok Studio → Analytics → the video** and read
+off, or screenshot, the same numbers.
+
+Either way, use only real numbers. If one is missing, leave it blank. Never
+estimate it.
 
 ## The review (both checkpoints)
 

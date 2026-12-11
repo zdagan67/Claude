@@ -20,7 +20,7 @@ the niche's typical numbers. Compare the idea with the account's own baselines a
 
 - **The idea:** the newest file in `ideas/` (or the one the user names), or an idea
   described in chat. If there's none, ask for one.
-- **The evidence:** the `tiktok-*` research files and any videos or stats the user
+- **The evidence:** the `research/tiktok-*` research files and any videos or stats the user
   shares. Read them directly.
 - If the file has a `## Case for` pitch or a `## Case against` critique, read them,
   but check their claims against the data yourself. Don't average their opinions.

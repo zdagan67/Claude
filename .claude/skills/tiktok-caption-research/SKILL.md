@@ -19,12 +19,13 @@ exist (written by `video-performance-review`). **Binding rules** there are
 mandatory, and **lessons** are strong guidance. The account's own baselines beat
 the niche's typical numbers. In the playbook, say which hooks, captions and hashtags have worked or failed on Red Tie Dad's own videos.
 
-## 0. Check what you can reach
+## 0. Connect to TikTok
 
-Needs a browser: **Claude in Chrome** (`mcp__claude-in-chrome__*`) or the
-**built-in browser** (`mcp__Claude_Browser__*`). Read the matching browser skill
-first. With no browser, stop. Tell the user this skill needs the Claude desktop app
-with Claude in Chrome. Never invent posts, hooks, hashtags or numbers.
+**Read `.claude/skills/shared/tiktok-browsing.md` in full first.** It covers the
+one-time setup, loading the Claude in Chrome tools, where everything is on
+TikTok's pages, the shared collection file, pacing, safety rules and where results
+are saved. Follow its "Start of every run" steps. If Claude in Chrome isn't
+connected, stop and send the user to its setup section.
 
 ## Rules
 
@@ -55,6 +56,8 @@ Note the date, the region, and whether you were logged in, since all three chang
 the results.
 
 ## 2. Record for each video
+
+Write each video to the shared collection file `research/collection-YYYY-MM-DD.csv` first (reuse today's or yesterday's if it exists; see the guide), then fill in this skill's own columns in its spreadsheet.
 
 | Field | Notes |
 |---|---|
@@ -110,4 +113,4 @@ structure or format, never their message.
    - 3 caption templates, each with a call to action
    - 3 ready-to-paste hashtag sets of 3–6 tags each, mixing broad and niche tags
    - hooks, phrases and tags to avoid
-3. Ask whether to save the files in the repository or just send them.
+3. Save everything in `research/` (see the shared guide), send the user the report, and offer to commit and push.

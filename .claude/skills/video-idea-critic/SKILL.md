@@ -22,7 +22,7 @@ the niche's typical numbers. Flag any binding rule the pitch breaks as a **fatal
 - **The idea:** the newest file in `ideas/` (or the one the user names), or an idea
   the user describes in chat. If there's none, ask for one, or offer to run
   `video-idea-pitch` first.
-- **The evidence:** the same research files the pitch used (`tiktok-*` spreadsheets
+- **The evidence:** the same research files the pitch used (`research/tiktok-*` spreadsheets
   and reports), plus any videos or stats the user shares. Read them yourself. Don't
   trust the pitch's summary of them.
 
