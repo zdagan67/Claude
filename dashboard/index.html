@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Tie Dad studio</title>
+<meta name="claude:search" content="A control panel for running a TikTok channel's Claude skills. It shows the weekly production loop as a flow of steps, one-click copy buttons for every command, the team of skills grouped by role, a Monday and Thursday rhythm, a setup checklist, and a box to paste the production board as a table. White, charcoal and red, like a dress shirt and tie.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#151515);--ink:light-dark(#1f1f1f,#f1efec);--soft:light-dark(#5a5a5a,#b9b6b1);--line:light-dark(#e4e1dc,#2e2e2e);--card:light-dark(#f6f4f0,#1d1d1d);--red:light-dark(#b3121b,#e0333c);--band:light-dark(#1f1f1f,#0d0d0d);--bandink:#f4f2ee}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:'Playfair Display',Georgia,serif;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:8px}
+h3{font-size:18px;margin:0 0 4px}
+p{margin:0}
+.lede{color:var(--soft);max-width:62ch}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 14px;font-weight:600}
+button:focus-visible,textarea:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button.go{background:var(--red);border-color:var(--red);color:#fff}
+a{color:var(--red)}
+code{font:14px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+
+/* hero */
+header.band{background:var(--band);color:var(--bandink)}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+header .lede{color:#c9c6c0}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.mark{width:56px;height:56px;border-radius:50%;overflow:hidden;border:3px solid #f4f2ee;background:#e9e5de;flex:none}
+.brand b{font-family:'Playfair Display',Georgia,serif;font-size:20px;letter-spacing:.5px}
+.cmd{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#2a2a2a;border-radius:14px;padding:12px 12px 12px 18px}
+.cmd code{font-size:17px;color:#fff;flex:1 1 220px}
+.cmd small{display:block;color:#a9a6a0;font-size:13px;margin-top:2px}
+
+/* loop */
+.loop{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:s}
+.loop li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;background:#262626;border-radius:12px;padding:10px 14px;color:#f4f2ee}
+.loop li::before{counter-increment:s;content:counter(s);width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#3a3a3a;font-weight:700;font-size:14px}
+.loop li.you{background:var(--red)}
+.loop li.you::before{background:#fff;color:#b3121b}
+.loop b{display:block;font-size:15px}
+.loop span{font-size:13px;color:#cfccc6}
+.loop li.you span{color:#ffe3e4}
+.back{margin-top:10px;font-size:13px;color:#cfccc6;display:flex;gap:8px;align-items:center}
+.back svg{flex:none}
+
+/* commands */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin-top:22px}
+.c{background:var(--card);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.c .say{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;gap:8px;align-items:center}
+.c .say code{flex:1}
+.c .say button{min-height:40px;padding:6px 12px;font-size:14px}
+.tag{font-size:13px;color:var(--soft)}
+.tag.web{color:var(--red);font-weight:600}
+.copied{background:var(--ink)!important;color:var(--bg)!important;border-color:var(--ink)!important}
+
+/* classes */
+.classes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:22px}
+.cls{border-top:4px solid var(--ink);padding-top:12px}
+.cls.lead{border-top-color:var(--red)}
+.cls h3{font-family:'Playfair Display',Georgia,serif;font-size:22px}
+.cls ul{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
+.cls li code{font-size:13px;color:var(--soft)}
+
+/* week */
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:20px}
+.day{background:var(--card);border-radius:10px;padding:10px 8px;min-height:96px;font-size:13px}
+.day b{display:block;font-size:14px;margin-bottom:4px}
+.day.on{background:var(--red);color:#fff}
+@media(max-width:700px){.week{grid-template-columns:repeat(2,minmax(0,1fr))}header .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* setup + board */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(20px,4vw,48px)}
+.check{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
+.check label{display:flex;gap:12px;align-items:flex-start;background:var(--card);border-radius:10px;padding:12px 14px;cursor:pointer}
+.check input{width:22px;height:22px;accent-color:#b3121b;flex:none;margin-top:1px}
+.check input:checked+span{text-decoration:line-through;color:var(--soft)}
+.prog{height:8px;background:var(--line);border-radius:8px;margin-top:14px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--red);width:0}
+textarea{width:100%;min-height:120px;font:15px/1.4 ui-monospace,Menlo,monospace;border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--bg);color:var(--ink);margin-top:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+#board table{border-collapse:collapse;width:100%;margin-top:16px;font-size:14px}
+#board th,#board td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+#board th{font-weight:700}
+#board h4{margin:18px 0 0;font-size:16px}
+.empty{margin-top:16px;padding:18px;border:2px dashed var(--line);border-radius:12px;color:var(--soft);font-size:15px}
+.folders{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin-top:16px}
+.folders div{background:var(--card);border-radius:10px;padding:12px 14px;font-size:14px}
+.folders code{display:block;font-weight:700;color:var(--ink);font-size:15px}
+footer{color:var(--soft);font-size:13px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+<div class="wrap">
+<div>
+<div class="brand">
+<div class="mark"><svg viewBox="30 80 140 140" width="100%" height="100%" aria-hidden="true"><path d="M86 84 L114 84 L117 102 C126 108 138 112 150 116 L50 116 C62 112 74 108 83 102 Z" fill="#1F1F1F"/><path d="M24 240 L24 150 C24 130 36 120 52 116 C66 112 77 110 85 106 L100 122 L115 106 C123 110 134 112 148 116 C164 120 176 130 176 150 L176 240 Z" fill="#fff" stroke="#1F1F1F" stroke-width="2.5"/><rect x="90" y="100" width="20" height="24" fill="#1F1F1F"/><path d="M91 120 L109 120 L105 136 L95 136 Z" fill="#B3121B"/><path d="M95 136 L105 136 L118 198 L100 216 L82 198 Z" fill="#B3121B"/><path d="M84 106 L100 122 L88 138 Z" fill="#fff" stroke="#1F1F1F" stroke-width="2"/><path d="M116 106 L100 122 L112 138 Z" fill="#fff" stroke="#1F1F1F" stroke-width="2"/></svg></div>
+<b>RED TIE DAD</b>
+</div>
+<h1>Your studio, one command a week</h1>
+<p class="lede" style="margin-top:14px">Every skill on your team, what it does, and the exact words to start it. Copy a command and paste it into Claude on your computer.</p>
+<div class="cmd">
+<code>Director, run the week.</code>
+<button class="go" data-copy="Director, run the week.">Copy</button>
+<small style="flex-basis:100%">Runs due reviews, trends, research and the project manager, then briefs you with a to-do list.</small>
+</div>
+</div>
+<div>
+<ol class="loop" id="loop"></ol>
+<p class="back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>Lessons from each review go back to step 1, and every skill has to follow them.</p>
+</div>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap">
+<h2>Commands</h2>
+<p class="lede">The ones marked <span class="tag web">needs Chrome</span> run in the Claude desktop app with Claude in Chrome connected.</p>
+<div class="grid" id="cmds"></div>
+</div>
+</section>
+
+<section class="band" style="background:var(--card)">
+<div class="wrap">
+<h2>Your weekly rhythm</h2>
+<p class="lede">Two runs a week keeps the trend data fresh. Reviews happen 2 and 7 days after each post.</p>
+<div class="week" id="week"></div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>The team</h2>
+<p class="lede">Eleven skills in four groups. The project manager and the performance reviewer have equal authority, and the reviewer's binding rules apply to everyone.</p>
+<div class="classes" id="classes"></div>
+</div>
+</section>
+
+<section class="band" style="background:var(--card)">
+<div class="wrap two">
+<div>
+<h2>Setup checklist</h2>
+<p class="lede">Do these once on your computer. Ticks are saved in this browser.</p>
+<div class="prog"><i id="bar"></i></div>
+<ul class="check" id="setup"></ul>
+</div>
+<div id="board">
+<h2>Production board</h2>
+<p class="lede">The Director keeps it in <code>production/board.md</code>. Paste its contents here to see it as a table.</p>
+<textarea id="paste" placeholder="Paste production/board.md here"></textarea>
+<div class="row"><button class="go" id="show">Show board</button><button id="clear">Clear</button></div>
+<div id="out"><div class="empty">No board yet. It's created the first time you say "Director, run the week."</div></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>Where everything is saved</h2>
+<p class="lede">All in your GitHub repository, on branch <code>claude/ecstatic-turing-ucxpah</code>.</p>
+<div class="folders" id="folders"></div>
+</div>
+</section>
+
+<footer class="band"><div class="wrap">Red Tie Dad studio · the skills live in <code>.claude/skills/</code></div></footer>
+
+<script>
+{
+const loop=[
+ ['Trends and research','Official TikTok pages: what is rising, top videos, hooks, sounds'],
+ ['Pitch','The case for your next video'],
+ ['Critic','The case against it'],
+ ['Objective read','Just the facts, plus a test'],
+ ['Project manager decides','Approve, or send it back to revise (3 rounds max)'],
+ ['You film and post','Using the filming brief: hook, beats, caption, hashtags','you'],
+ ['Reviews at 2 and 7 days','Real numbers vs the brief, then lessons and rules']
+];
+document.getElementById('loop').innerHTML=loop.map(([b,s,c])=>`<li class="${c||''}"><div><b>${b}</b><span>${s}</span></div></li>`).join('');
+
+const cmds=[
+ ['Run everything','Director, run the week.','director-of-production',1,'Monday for the full run, Thursday for trends plus any due reviews.'],
+ ['Decide my next video','Project manager, decide my next video.','video-project-manager',0,'Pitch, critic and objective read, then a filming brief.'],
+ ['Review a posted video','Review my video. Here is the link and the date I posted it.','video-performance-review',0,'At 2 days and 7 days. It can read TikTok Studio if you let it.'],
+ ['Trend forecast','Run the trend forecast.','tiktok-trend-forecast',1,'What is rising in conservative politics, virtue and parenthood.'],
+ ['Hooks, captions and sounds','Run the caption and sound research skills on the same 200 videos.','tiktok-caption-research + tiktok-sound-research',1,'Shares one collection, so videos are visited once.'],
+ ['Top videos by views','Run the niche research skill.','tiktok-niche-research',1,'About 100 top videos and why they worked.'],
+ ['Just a pitch','Pitch my next video.','video-idea-pitch',0,'An idea with hook, script, caption and hashtags.'],
+ ['Poke holes in it','Argue against that video idea.','video-idea-critic',0,'The strongest honest case against.'],
+ ['Neutral read','Give me the objective read on that idea.','video-idea-objective',0,'Verified, disputed and unknown, plus a test.']
+];
+document.getElementById('cmds').innerHTML=cmds.map(([t,say,sk,web,note],i)=>`<div class="c"><h3>${t}</h3><p class="tag">${note}</p><div class="say"><code>${say}</code><button data-copy="${say.replace(/"/g,'&quot;')}">Copy</button></div><p class="tag ${web?'web':''}">${web?'Needs Chrome · ':''}${sk}</p></div>`).join('');
+
+const week=[['Mon','Full run: reviews, trends, research if stale, next video',1],['Tue','Film this week’s video'],['Wed','Post it. Send the link',],['Thu','Trends plus due reviews',1],['Fri','2-day review if you posted Wed'],['Sat','Rest'],['Sun','Rest']];
+document.getElementById('week').innerHTML=week.map(([d,t,on])=>`<div class="day ${on?'on':''}"><b>${d}</b>${t}</div>`).join('');
+
+const classes=[
+ ['Research','Needs Chrome',[['Niche research','tiktok-niche-research'],['Sound research','tiktok-sound-research'],['Caption research','tiktok-caption-research'],['Trend forecast','tiktok-trend-forecast']]],
+ ['Ideas','Works anywhere',[['Pitch','video-idea-pitch'],['Critic','video-idea-critic'],['Objective read','video-idea-objective']]],
+ ['Decision','Equal authority',[['Project manager','video-project-manager'],['Performance reviewer','video-performance-review']]],
+ ['Operations','Runs the schedule',[['Director of Production','director-of-production'],['Browsing guide','shared/tiktok-browsing.md']],1]
+];
+document.getElementById('classes').innerHTML=classes.map(([h,sub,items,lead])=>`<div class="cls ${lead?'lead':''}"><h3>${h}</h3><p class="tag">${sub}</p><ul>${items.map(([n,c])=>`<li>${n}<br><code>${c}</code></li>`).join('')}</ul></div>`).join('');
+
+const setup=['Install the Claude desktop app and sign in','Install the Claude in Chrome extension and sign in with the same account','In the extension, allow tiktok.com, www.tiktok.com and ads.tiktok.com','Open your repository in the desktop app, on branch claude/ecstatic-turing-ucxpah','Optional: sign in to TikTok in Chrome, so the reviewer can read TikTok Studio','First run: say “Director, run the week.” and stay nearby for CAPTCHAs'];
+let done={};try{done=JSON.parse(localStorage.getItem('rtd-setup')||'{}')}catch(e){}
+const sEl=document.getElementById('setup');
+sEl.innerHTML=setup.map((t,i)=>`<li><label><input type="checkbox" id="s${i}" ${done['s'+i]?'checked':''}><span>${t}</span></label></li>`).join('');
+const bar=()=>{const n=sEl.querySelectorAll('input:checked').length;document.getElementById('bar').style.width=(n/setup.length*100)+'%'};
+sEl.addEventListener('change',e=>{done[e.target.id]=e.target.checked;try{localStorage.setItem('rtd-setup',JSON.stringify(done))}catch(x){}bar()});
+bar();
+
+const folders=[['.claude/skills/','All eleven skills, the browsing guide and the README'],['research/','Collections, research reports, trend snapshots'],['ideas/','Each pitch with its critique, objective read and PM decision'],['performance/','The review log, lessons and binding rules'],['production/','The Director’s board'],['dashboard/','This page']];
+document.getElementById('folders').innerHTML=folders.map(([f,t])=>`<div><code>${f}</code>${t}</div>`).join('');
+
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copy);const o=b.textContent;b.textContent='Copied';b.classList.add('copied');setTimeout(()=>{b.textContent=o;b.classList.remove('copied')},1400)}catch(x){b.textContent='Select and copy'}});
+
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/`(.+?)`/g,'<code>$1</code>');
+function render(txt){
+ const lines=txt.split(/\r?\n/);let h='',tbl=[];
+ const flush=()=>{if(!tbl.length)return;const rows=tbl.filter(r=>!/^\s*\|?\s*:?-{2,}/.test(r)).map(r=>r.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim()));const [head,...body]=rows;h+=`<div class="scroll"><table class="stack"><thead><tr>${head.map(c=>`<th>${md(c)}</th>`).join('')}</tr></thead><tbody>${body.map(r=>`<tr>${r.map(c=>`<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;tbl=[]};
+ for(const l of lines){if(/^\s*\|/.test(l)){tbl.push(l);continue}flush();
+  if(/^##\s+/.test(l))h+=`<h4>${md(l.replace(/^##\s+/,''))}</h4>`;
+  else if(/^#\s+/.test(l))continue;
+  else if(/^\s*-\s+/.test(l))h+=`<p>• ${md(l.replace(/^\s*-\s+/,''))}</p>`;
+  else if(l.trim())h+=`<p class="tag">${md(l.replace(/^_|_$/g,''))}</p>`;}
+ flush();
+ document.getElementById('out').innerHTML=h||'<div class="empty">Nothing to show. Paste the whole board file.</div>';
+}
+const ta=document.getElementById('paste');
+try{const s=localStorage.getItem('rtd-board');if(s){ta.value=s;render(s)}}catch(e){}
+document.getElementById('show').addEventListener('click',()=>{try{localStorage.setItem('rtd-board',ta.value)}catch(e){}render(ta.value)});
+document.getElementById('clear').addEventListener('click',()=>{ta.value='';try{localStorage.removeItem('rtd-board')}catch(e){}document.getElementById('out').innerHTML='<div class="empty">No board yet. It’s created the first time you say “Director, run the week.”</div>'});
+}
+</script>
+</body>
+</html>
