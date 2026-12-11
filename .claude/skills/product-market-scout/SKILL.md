@@ -29,6 +29,16 @@ feminism" is not. Note borderline ideas under **Dropped (brand)** with the reaso
 ## Method: read the open web, never scrape
 
 Use web search. Use Claude in Chrome (read-only) for detail pages if it is connected.
+
+**Official APIs first (when keys are set):** follow `.claude/skills/shared/market-apis.md`.
+- **Etsy API** for every Etsy-sold product idea: competing listing count, price range,
+  favourites, and what the top listings offer.
+- **YouTube API** for every buyer group and teaching topic: real view counts of the top
+  videos, which show how much interest there is outside TikTok.
+- Check with `[ -n "$ETSY_API_KEY" ]` and `[ -n "$YOUTUBE_API_KEY" ]`. If one isn't set,
+  say so in the report under Unknowns, remind the user how to add it, and use web pages.
+- Never print, save or commit a key. In Sources, write "Etsy API" or "YouTube API" with
+  the date and search term.
 - Read public pages as a person would: best-seller lists, product pages, reviews, group
   descriptions, trend charts. No scraping tools, no bulk downloads, no automated
   crawling, no logging into seller or ad accounts, no posting or joining groups.
@@ -74,7 +84,7 @@ For each, find out whether these people **buy** things like this, not just talk:
 
 | Signal | Where |
 |---|---|
-| Demand | Google Trends (seasonality, rising or falling), best-seller lists, review counts on top listings, "people also ask" |
+| Demand | YouTube API view counts, Etsy API listing counts and favourites, Google Trends (seasonality, rising or falling), best-seller lists, review counts on top listings, "people also ask" |
 | Price | What the top 10 sellers charge (low / typical / high) |
 | Competition | How many similar listings, how strong the top ones look, what's missing |
 | Gaps | 1–3 star reviews of top competitors: what buyers wish were different |
