@@ -18,6 +18,7 @@ Research output goes in `research/`, ideas in `ideas/`, results in `performance/
 | `tiktok-sound-research` | The sounds and spoken content of 200 "most relevant" videos |
 | `tiktok-caption-research` | The captions, hooks and hashtags of 200 "most relevant" videos |
 | `conversation-pulse` | Weekly read of Reddit (across viewpoints) and the news on masculinity, virtue, parenting and politics, with 5 sourced, respectful moments to speak to |
+| `product-market-scout` | Off-TikTok too: finds products that fit the brand (ties, guides, a book, printables, anything) and the groups of people who already buy them, with a cheap first test for each. Monthly, plus before gift seasons. Read-only web research, no scrapers. |
 | `tiktok-trend-forecast` | Snapshots TikTok's official trend pages twice a week and flags what's rising in conservative politics, virtue and parenthood, with a Red Tie Dad angle for each. Official pages only, no scrapers. |
 
 ## Class 2: Ideas (works anywhere, reads the research files)

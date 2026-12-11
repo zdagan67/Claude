@@ -47,6 +47,7 @@ _Updated YYYY-MM-DD_
 |---|---|---|
 | Trend forecast | … | every 3–4 days (Mon + Thu) |
 | Niche / sound / caption research | … | every 14 days |
+| Product market scout | … | every 30 days, and 4–6 weeks before gift seasons |
 | Performance lessons | … | after each 7-day review |
 
 ## Pipeline
@@ -75,6 +76,9 @@ Do these in order. Skip any step that isn't due, and say that you skipped it.
    together on one shared collection**, then niche research. A full refresh takes a
    while, so tell the user before starting. If they're short on time, offer to
    run just the trend forecast.
+   **Market scout:** run `product-market-scout` if its last report is 30 or more days old,
+   or a gift season (Valentine's, Easter, graduations, Father's Day, Christmas) is 4–6
+   weeks away. Put its top pick and first test in the briefing.
 5. **Next video:** if no approved brief is waiting to be filmed, run
    `video-project-manager`. If one is already waiting, don't make another. Remind the
    user to film it instead. At most **2 approved, unfilmed briefs** at a time.
@@ -100,6 +104,7 @@ Keep it to one screen:
 - **Outreach:** replies to post, messages to send (from the outreach manager's
   "Send these" list), follow-ups due, and any collab results.
 - **This week's pulse:** the top 2 remark-worthy moments, with their filming window.
+- **Products:** the market scout's top pick and the first test to run (when it ran).
 - **Trends to watch:** the forecast's top 2–3, each with its posting window.
 - **What ran and what was skipped,** and why, plus any blockers.
 - **Your to-do list,** in order. For example: film and post the video, send the link,
