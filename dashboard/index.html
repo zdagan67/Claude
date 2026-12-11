@@ -158,6 +158,7 @@ footer{color:var(--soft);font-size:13px}
 <div id="board">
 <h2>Production board</h2>
 <p class="lede">The Director keeps it in <code>production/board.md</code>. Paste its contents here to see it as a table.</p>
+<p class="tag" id="live" style="margin-top:6px;color:var(--red);font-weight:600"></p>
 <textarea id="paste" placeholder="Paste production/board.md here"></textarea>
 <div class="row"><button class="go" id="show">Show board</button><button id="clear">Clear</button></div>
 <div id="out"><div class="empty">No board yet. It's created the first time you say "Director, run the week."</div></div>
@@ -239,7 +240,8 @@ function render(txt){
  document.getElementById('out').innerHTML=h||'<div class="empty">Nothing to show. Paste the whole board file.</div>';
 }
 const ta=document.getElementById('paste');
-try{const s=localStorage.getItem('rtd-board');if(s){ta.value=s;render(s)}}catch(e){}
+const note=document.getElementById('live');
+fetch('board.md',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{if(!/\|/.test(t))throw 0;ta.value=t;render(t);note.textContent='Live from your repository. Updates each time the board is pushed.'}).catch(()=>{try{const s=localStorage.getItem('rtd-board');if(s){ta.value=s;render(s)}}catch(e){}});
 document.getElementById('show').addEventListener('click',()=>{try{localStorage.setItem('rtd-board',ta.value)}catch(e){}render(ta.value)});
 document.getElementById('clear').addEventListener('click',()=>{ta.value='';try{localStorage.removeItem('rtd-board')}catch(e){}document.getElementById('out').innerHTML='<div class="empty">No board yet. It’s created the first time you say “Director, run the week.”</div>'});
 }
