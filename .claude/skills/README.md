@@ -19,5 +19,10 @@
 Each idea is saved in `ideas/YYYY-MM-DD-<slug>.md` with three sections:
 `## Case for`, `## Case against`, `## Objective read`.
 
-Typical flow: run the research, then *"Pitch my next video, then argue against it,
-then give me the objective read."*
+## Class 3: Decision
+
+| Skill | Role |
+|---|---|
+| `video-project-manager` | Runs pitch → critic → objective, then decides. Approve: a filming brief for you. Revise: the pitch is redone from the critique and reviewed again (3 rounds max). |
+
+Typical flow: run the research, then *"Project manager, decide my next video."*
