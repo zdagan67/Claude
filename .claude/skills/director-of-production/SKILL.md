@@ -118,6 +118,9 @@ Ask before creating any schedule. Set only what the user agrees to.
 
 ## Health checks (every run)
 
+- `research/pulse/access.md` says Reddit was blocked: list it under **Blockers** with
+  the fix to try (allow reddit.com in the Claude in Chrome settings). If it's a browser
+  block that can't be changed, say the pulse is running on its fallback.
 - An approved brief has been sitting unfilmed for more than 7 days: ask the user
   whether to keep it or drop it.
 - A posted video has missed its reviews: chase the numbers.

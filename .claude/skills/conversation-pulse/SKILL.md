@@ -27,6 +27,39 @@ apply to every remark you suggest.
 in. No scraping scripts or unofficial Reddit API tools. Stop at CAPTCHAs and ask
 the user.
 
+### Access check (do this once, before step 1)
+
+Open `https://www.reddit.com/r/daddit/top/?t=week` once in the browser.
+
+- **It loads:** go on with step 1.
+- **Permission prompt or "not allowed" for this site in the extension:** ask the user
+  to allow `reddit.com` and `www.reddit.com` in the Claude in Chrome settings, then try
+  again **once**.
+- **Blocked by the extension or the browser itself** (the site isn't available to
+  Claude, a block page, or a refusal that no setting fixes): **don't try to get around
+  it.** No old.reddit.com, mirrors, proxies, RSS or JSON tricks, other tools, or
+  retries. Write `Reddit: blocked by browser on YYYY-MM-DD` at the top of the report,
+  and use the **fallback** below.
+- **A CAPTCHA, "you've been blocked" or a network error from Reddit:** stop, tell the
+  user, and use the fallback for this run.
+
+Note the result in `research/pulse/access.md` (the date and result), so next week's run
+knows what to expect and the Director can list it under blockers.
+
+### Fallback when Reddit can't be read
+
+1. **Web search restricted to reddit.com** for each pillar, past week (e.g.
+   `site:reddit.com daddit`, `site:reddit.com r/AskMen friendship`). Use only what the
+   search results show (titles and snippets). Don't open pages the browser blocks.
+2. **Other public discussion the browser can open:** comment sections under the
+   week's top YouTube videos on fatherhood, masculinity and current events (read the
+   top comments only), and the comments on Red Tie Dad's own TikToks (from
+   `outreach/comments-*.md`, if they exist).
+3. **The news,** as in step 2, which doesn't depend on Reddit.
+
+Mark every pillar section that used the fallback as **"partial: Reddit unavailable"**,
+and lower your confidence about what "people are saying" accordingly.
+
 ## 1. Read Reddit (the past 7 days)
 
 In each community, open **Top → This week**, and skim **Hot**. Read the 10–15 top
