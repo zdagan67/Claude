@@ -72,6 +72,19 @@ Before anything goes in the report, **drop it** if it's any of these:
   no facts behind it.
 - **Satire and unverified claims** presented as news.
 
+**Signals to check on every post:**
+- **Genuine:** a text post with a real question or story, long comments that give
+  reasons or experiences, people replying to each other's points, and a calm title.
+- **Meme:** mainly an image or a screenshot, the joke is the point, and comments are
+  mostly one-liners.
+- **Ragebait:** a provocative or absolute title ("all men…", "they're coming for…"),
+  a link with no context, a lot of short angry replies, comments far outnumbering upvotes,
+  and moderators locking the thread or posting warnings.
+
+**Borderline posts:** if a post shows mixed signals, don't quietly use it or quietly
+drop it. List it under **Borderline (not used)** in the report, with one line on why,
+so the user can decide.
+
 **Keep instead:** sincere questions, personal experiences shared in good faith,
 thoughtful disagreement with reasons, practical advice, and news with real facts.
 A topic can be heated and still pass, if the post itself is sincere and constructive.
@@ -140,7 +153,7 @@ Save `research/pulse/pulse-YYYY-MM-DD.md` and send it to the user:
    subreddits' lean noted
 3. **The news:** the stories that matter for the brand, sourced
 4. **The 5 remark-worthy moments** (each one passed the meme and ragebait filter): angle, hook, format and guardrails for each
-5. **Stay out of it**
+5. **Stay out of it**, then **Borderline (not used)**
 6. **Questions to answer:** real questions from Reddit worth a "Dad, can you…"
    video (paraphrased)
 7. **Limits:** the date, which communities were read, logged in or not, and that
