@@ -63,3 +63,9 @@ Rules for the whole team: [`shared/outreach-rules.md`](shared/outreach-rules.md)
 **One command:** *"Director, run the week."* (Monday is the full run, Wednesday is outreach, Thursday is trends plus any due reviews.)
 
 Typical flow: research → *"Project manager, decide my next video."* → film and post → *"Review my video"* at 2 days and 7 days → the lessons feed the next research and decision.
+
+## Dormant (not loaded)
+
+| Skill | Role |
+|---|---|
+| `../skills-dormant/brand-onboarding` | For a sellable copy: interviews a new owner and rewrites the whole team for their brand. Switch it on by moving the folder into `.claude/skills/`. |
