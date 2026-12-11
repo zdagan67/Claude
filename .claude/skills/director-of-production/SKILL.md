@@ -23,6 +23,7 @@ Don't settle it quietly.
 | Skill | Job | Needs a browser |
 |---|---|---|
 | `tiktok-trend-forecast` | What's rising in the three pillars | yes |
+| `conversation-pulse` | What people are saying on Reddit and in the news this week | yes (or a partial web fallback) |
 | `tiktok-niche-research` | Top videos by views | yes (or the partial web fallback) |
 | `tiktok-sound-research` | Sounds of the "most relevant" videos | yes |
 | `tiktok-caption-research` | Captions, hooks, hashtags | yes |
@@ -67,7 +68,8 @@ Do these in order. Skip any step that isn't due, and say that you skipped it.
    after posting), run `video-performance-review`. Lessons must be current before
    anything new gets decided.
 3. **Trend forecast:** run `tiktok-trend-forecast` if the last snapshot is 3 or more
-   days old.
+   days old. **Pulse:** run `conversation-pulse` on Mondays, or if the last pulse is 7 or more days
+   old. Topical moments go to the project manager first, since they have short windows.
 4. **Research refresh:** if the niche, sound or caption research is 14 or more days old,
    or the newest lessons flag a topic to dig into, run **caption and sound research
    together on one shared collection**, then niche research. A full refresh takes a
@@ -97,6 +99,7 @@ Keep it to one screen:
 - **New rules:** any binding rule the performance reviewer added.
 - **Outreach:** replies to post, messages to send (from the outreach manager's
   "Send these" list), follow-ups due, and any collab results.
+- **This week's pulse:** the top 2 remark-worthy moments, with their filming window.
 - **Trends to watch:** the forecast's top 2–3, each with its posting window.
 - **What ran and what was skipped,** and why, plus any blockers.
 - **Your to-do list,** in order. For example: film and post the video, send the link,

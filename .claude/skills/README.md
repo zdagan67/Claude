@@ -3,7 +3,7 @@
 ## Setup for the TikTok skills (once, on your computer)
 
 1. Install the **Claude desktop app** and the **Claude in Chrome** extension, and sign in to both.
-2. In the extension, allow `tiktok.com`, `www.tiktok.com` and `ads.tiktok.com`.
+2. In the extension, allow `tiktok.com`, `www.tiktok.com`, `ads.tiktok.com`, `reddit.com` and `www.reddit.com`.
 3. Open this repository in the desktop app.
 4. Optional: sign in to TikTok in Chrome (needed only so the performance reviewer can read your TikTok Studio).
 
@@ -17,6 +17,7 @@ Research output goes in `research/`, ideas in `ideas/`, results in `performance/
 | `tiktok-niche-research` | Top ~100 videos in the niche by views, and why they worked |
 | `tiktok-sound-research` | The sounds and spoken content of 200 "most relevant" videos |
 | `tiktok-caption-research` | The captions, hooks and hashtags of 200 "most relevant" videos |
+| `conversation-pulse` | Weekly read of Reddit (across viewpoints) and the news on masculinity, virtue, parenting and politics, with 5 sourced, respectful moments to speak to |
 | `tiktok-trend-forecast` | Snapshots TikTok's official trend pages twice a week and flags what's rising in conservative politics, virtue and parenthood, with a Red Tie Dad angle for each. Official pages only, no scrapers. |
 
 ## Class 2: Ideas (works anywhere, reads the research files)

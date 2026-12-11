@@ -142,7 +142,7 @@ footer{color:var(--soft);font-size:13px}
 <section class="band">
 <div class="wrap">
 <h2>The team</h2>
-<p class="lede">Twenty skills in five groups. The project manager and the performance reviewer have equal authority, and the reviewer's binding rules apply to everyone.</p>
+<p class="lede">Twenty-one skills in five groups. The project manager and the performance reviewer have equal authority, and the reviewer's binding rules apply to everyone.</p>
 <div class="classes" id="classes"></div>
 </div>
 </section>
@@ -194,6 +194,7 @@ const cmds=[
  ['Decide my next video','Project manager, decide my next video.','video-project-manager',0,'Pitch, critic and objective read, then a filming brief.'],
  ['Review a posted video','Review my video. Here is the link and the date I posted it.','video-performance-review',0,'At 2 days and 7 days. It can read TikTok Studio if you let it.'],
  ['Trend forecast','Run the trend forecast.','tiktok-trend-forecast',1,'What is rising in conservative politics, virtue and parenthood.'],
+ ['This week\u2019s pulse','Run the conversation pulse.','conversation-pulse',1,'What Reddit and the news are saying about masculinity, virtue, parenting and politics, with 5 moments to speak to.'],
  ['Hooks, captions and sounds','Run the caption and sound research skills on the same 200 videos.','tiktok-caption-research + tiktok-sound-research',1,'Shares one collection, so videos are visited once.'],
  ['Top videos by views','Run the niche research skill.','tiktok-niche-research',1,'About 100 top videos and why they worked.'],
  ['Run outreach','Outreach manager, plan the week.','outreach-manager',0,'Comment replies first, then this week\u2019s approved messages for you to send.'],
@@ -209,7 +210,7 @@ const week=[['Mon','Full run: reviews, trends, research if stale, next video',1]
 document.getElementById('week').innerHTML=week.map(([d,t,on])=>`<div class="day ${on?'on':''}"><b>${d}</b>${t}</div>`).join('');
 
 const classes=[
- ['Research','Needs Chrome',[['Niche research','tiktok-niche-research'],['Sound research','tiktok-sound-research'],['Caption research','tiktok-caption-research'],['Trend forecast','tiktok-trend-forecast']]],
+ ['Research','Needs Chrome',[['Niche research','tiktok-niche-research'],['Sound research','tiktok-sound-research'],['Caption research','tiktok-caption-research'],['Trend forecast','tiktok-trend-forecast'],['Conversation pulse','conversation-pulse']]],
  ['Ideas','Works anywhere',[['Pitch','video-idea-pitch'],['Critic','video-idea-critic'],['Objective read','video-idea-objective']]],
  ['Decision','Equal authority',[['Project manager','video-project-manager'],['Performance reviewer','video-performance-review']]],
  ['Outreach','Claude drafts, you send',[['Community listener','community-listener'],['Reply writer','reply-writer'],['Collaborator scout','collaborator-scout'],['Opportunity scout','opportunity-scout'],['Outreach writer','outreach-writer'],['Media kit builder','media-kit-builder'],['Outreach critic','outreach-critic'],['Outreach manager','outreach-manager'],['Relationship tracker','relationship-tracker']]],
@@ -217,7 +218,7 @@ const classes=[
 ];
 document.getElementById('classes').innerHTML=classes.map(([h,sub,items,lead])=>`<div class="cls ${lead?'lead':''}"><h3>${h}</h3><p class="tag">${sub}</p><ul>${items.map(([n,c])=>`<li>${n}<br><code>${c}</code></li>`).join('')}</ul></div>`).join('');
 
-const setup=['Install the Claude desktop app and sign in','Install the Claude in Chrome extension and sign in with the same account','In the extension, allow tiktok.com, www.tiktok.com and ads.tiktok.com','Open your repository in the desktop app, on branch claude/ecstatic-turing-ucxpah','Optional: sign in to TikTok in Chrome, so the reviewer can read TikTok Studio','First run: say “Director, run the week.” and stay nearby for CAPTCHAs'];
+const setup=['Install the Claude desktop app and sign in','Install the Claude in Chrome extension and sign in with the same account','In the extension, allow tiktok.com, www.tiktok.com, ads.tiktok.com and reddit.com','Open your repository in the desktop app, on branch claude/ecstatic-turing-ucxpah','Optional: sign in to TikTok in Chrome, so the reviewer can read TikTok Studio','First run: say “Director, run the week.” and stay nearby for CAPTCHAs'];
 let done={};try{done=JSON.parse(localStorage.getItem('rtd-setup')||'{}')}catch(e){}
 const sEl=document.getElementById('setup');
 sEl.innerHTML=setup.map((t,i)=>`<li><label><input type="checkbox" id="s${i}" ${done['s'+i]?'checked':''}><span>${t}</span></label></li>`).join('');
@@ -225,7 +226,7 @@ const bar=()=>{const n=sEl.querySelectorAll('input:checked').length;document.get
 sEl.addEventListener('change',e=>{done[e.target.id]=e.target.checked;try{localStorage.setItem('rtd-setup',JSON.stringify(done))}catch(x){}bar()});
 bar();
 
-const folders=[['.claude/skills/','All twenty skills, the shared guides and the README'],['research/','Collections, research reports, trend snapshots'],['ideas/','Each pitch with its critique, objective read and PM decision'],['performance/','The review log, lessons and binding rules'],['outreach/','Comments, prospects, drafts, the tracker and outreach rules'],['production/','The Director’s board'],['dashboard/','This page']];
+const folders=[['.claude/skills/','All twenty-one skills, the shared guides and the README'],['research/','Collections, research reports, trend snapshots, weekly pulse'],['ideas/','Each pitch with its critique, objective read and PM decision'],['performance/','The review log, lessons and binding rules'],['outreach/','Comments, prospects, drafts, the tracker and outreach rules'],['production/','The Director’s board'],['dashboard/','This page']];
 document.getElementById('folders').innerHTML=folders.map(([f,t])=>`<div><code>${f}</code>${t}</div>`).join('');
 
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copy);const o=b.textContent;b.textContent='Copied';b.classList.add('copied');setTimeout(()=>{b.textContent=o;b.classList.remove('copied')},1400)}catch(x){b.textContent='Select and copy'}});

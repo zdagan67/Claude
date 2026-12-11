@@ -10,7 +10,8 @@ before the first TikTok step.
 2. Install the **Claude in Chrome** extension in Google Chrome and sign in to it with
    the same Claude account.
 3. In the extension's settings, **allow these sites:** `tiktok.com`, `www.tiktok.com`
-   and `ads.tiktok.com` (the Creative Center).
+   and `ads.tiktok.com` (the Creative Center), plus `reddit.com` and `www.reddit.com`
+   for `conversation-pulse`.
 4. In the desktop app, open this repository on branch
    `claude/ecstatic-turing-ucxpah` (or a branch it's been merged into), so the skills load.
 5. Optional: sign in to TikTok in Chrome. Research works either way. Being logged in
