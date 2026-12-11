@@ -39,6 +39,28 @@ pip install llmlingua
 - Use a smaller model for routine work; save the largest for hard problems.
 - On the API, use prompt caching for large repeated prefixes.
 
+## Free Claude Code (included as a submodule)
+
+[`free-claude-code/`](https://github.com/Alishahryar1/free-claude-code) is a local proxy that lets Claude Code (and other coding agents) run on **other providers' models**, including free tiers such as NVIDIA NIM, instead of Anthropic's. It also includes RTK and Headroom for token optimization.
+
+It is **not an MCP connector**: it runs on your computer between Claude Code and the model, so it can't be added under Settings → Connectors. When you use it, Claude Code's interface stays the same but the answers come from whichever non-Claude model you pick.
+
+It's linked as a git submodule (its own AGPL-3.0 license applies to it). To get its files after cloning this repo:
+
+```bash
+git submodule update --init
+```
+
+Install and run it (its own installer, macOS/Linux):
+
+```bash
+curl -fsSL "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh" | sh
+fcc-server     # opens the Admin UI: add a provider key (e.g. NVIDIA NIM)
+fcc-claude     # starts Claude Code routed through it
+```
+
+Windows and full setup instructions are in [its README](https://github.com/Alishahryar1/free-claude-code#quick-start). Provider free tiers and limits are set by each provider and can change.
+
 ## The MCP connector
 
 A stateless MCP server (Streamable HTTP, endpoint `/mcp`) with four tools:
