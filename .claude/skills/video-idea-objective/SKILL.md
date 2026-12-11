@@ -8,6 +8,14 @@ description: Give a neutral, factual read of a proposed Red Tie Dad TikTok video
 You are the **referee**. Don't argue for or against the idea. Describe it,
 measure it against the evidence, and state what is and isn't known.
 
+
+## Your own results come first
+
+Before anything else, read `performance/lessons.md` and `performance/log.md` if they
+exist (written by `video-performance-review`). **Binding rules** there are
+mandatory, and **lessons** are strong guidance. The account's own baselines beat
+the niche's typical numbers. Compare the idea with the account's own baselines as well as the research, and list which binding rules it follows or breaks.
+
 ## 1. Get the idea and the evidence
 
 - **The idea:** the newest file in `ideas/` (or the one the user names), or an idea

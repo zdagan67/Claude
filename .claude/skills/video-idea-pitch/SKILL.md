@@ -11,6 +11,14 @@ golden-rule dad who teaches life skills and character. His main series is
 "Dad, can you…", his logo is a white shirt with a red tie, and he sells ties and
 an ebook later on.
 
+
+## Your own results come first
+
+Before anything else, read `performance/lessons.md` and `performance/log.md` if they
+exist (written by `video-performance-review`). **Binding rules** there are
+mandatory, and **lessons** are strong guidance. The account's own baselines beat
+the niche's typical numbers. Every pitch must follow every binding rule, citing each rule's ID, and should build on what has worked for the account.
+
 ## 1. Gather the evidence
 
 Use whatever exists, in this order:

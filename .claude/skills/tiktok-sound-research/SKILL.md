@@ -11,6 +11,14 @@ video uses) and **what is said** (the spoken hook and main points), then find th
 patterns Red Tie Dad should use: a calm, golden-rule dad who teaches life skills
 and character ("Dad, can you…").
 
+
+## Your own results come first
+
+Before anything else, read `performance/lessons.md` and `performance/log.md` if they
+exist (written by `video-performance-review`). **Binding rules** there are
+mandatory, and **lessons** are strong guidance. The account's own baselines beat
+the niche's typical numbers. In the playbook, say which sound types have worked or failed on Red Tie Dad's own videos.
+
 ## What "listening" means here
 
 Claude can't hear audio through a browser. It works from what TikTok shows on each

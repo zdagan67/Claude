@@ -11,6 +11,14 @@ niche's hashtags, note **what the post says** (written caption and on-screen tex
 hashtag guidance for Red Tie Dad: a calm, golden-rule dad who teaches life skills
 and character ("Dad, can you…").
 
+
+## Your own results come first
+
+Before anything else, read `performance/lessons.md` and `performance/log.md` if they
+exist (written by `video-performance-review`). **Binding rules** there are
+mandatory, and **lessons** are strong guidance. The account's own baselines beat
+the niche's typical numbers. In the playbook, say which hooks, captions and hashtags have worked or failed on Red Tie Dad's own videos.
+
 ## 0. Check what you can reach
 
 Needs a browser: **Claude in Chrome** (`mcp__claude-in-chrome__*`) or the

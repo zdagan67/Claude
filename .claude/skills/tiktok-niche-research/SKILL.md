@@ -12,6 +12,14 @@ teaches life skills and character, "Dad, can you…") can learn from them.
 TikTok publishes no official "top 100" for a topic. The list is the best
 approximation from what can be seen publicly. Say so in the deliverable.
 
+
+## Your own results come first
+
+Before anything else, read `performance/lessons.md` and `performance/log.md` if they
+exist (written by `video-performance-review`). **Binding rules** there are
+mandatory, and **lessons** are strong guidance. The account's own baselines beat
+the niche's typical numbers. In the report, compare the niche's top videos with Red Tie Dad's own results, and search more deeply on the topics and formats the lessons flag.
+
 ## 0. Check what you can reach
 
 This needs a real browser. Use, in order of preference:

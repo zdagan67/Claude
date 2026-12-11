@@ -22,7 +22,23 @@ research → pitch → critic → objective → PM decision
 best version so far with the open concerns, or a recommendation to drop the idea.
 Never loop forever.
 
-## Round 0: Read the research
+## Round 0a: Read the performance lessons FIRST (binding)
+
+Read `performance/lessons.md` and the newest entries of `performance/log.md`, which
+the `video-performance-review` skill writes. That reviewer has **the same authority
+as you**:
+
+- Its **binding rules are mandatory.** You may not approve a pitch that breaks one,
+  and you can't overrule, waive or reinterpret one. Only a later performance review can
+  change or retire a rule.
+- Its **lessons** are strong guidance. If you go against one, say why in the decision.
+- Its **baselines** (the account's own median numbers) replace the research's typical
+  numbers in every "What to measure" target, once it has 3 or more reviewed videos.
+- Pass the rules and lessons to the pitch, critic and objective skills in every round.
+
+If the files don't exist yet, no video has been reviewed. Say so and carry on.
+
+## Round 0b: Read the research
 
 Read the newest `tiktok-niche-research`, `tiktok-sound-research` and
 `tiktok-caption-research` files (`tiktok-*-YYYY-MM-DD.xlsx` / `.csv` and their
@@ -50,6 +66,9 @@ sections in the idea file (`## Case for, round 2`, and so on) so the history sta
 Weigh the three, using the objective read as the tie-breaker on facts:
 
 - **APPROVE** if all of these hold:
+  - it follows **every binding rule** in `performance/lessons.md`. Check each one by
+    its ID (R1, R2…) in the decision. Breaking even one rule means **REVISE**, whatever
+    else holds.
   - no **fatal** objection is left, either unanswered or confirmed by the objective read
   - every **serious** objection is fixed, or the objective read marks it disputed
     or unknown, and a cheap test can check it
@@ -101,6 +120,12 @@ Give the user this, and save it to the idea file under `## Filming brief`:
 results would justify a part 2.
 
 **Risks accepted:** the objections the PM chose to live with, in one line each.
+
+**Rules followed:** the binding rule IDs this brief follows, and the lessons it
+applies.
+
+**After you post:** tell me the link and the date, and the performance reviewer
+will check it at 2 days and 7 days (`video-performance-review`).
 
 ## Rules
 
