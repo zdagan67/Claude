@@ -8,7 +8,7 @@
 4. Optional: sign in to TikTok in Chrome (needed only so the performance reviewer can read your TikTok Studio).
 
 Full details and the browsing rules are in [`shared/tiktok-browsing.md`](shared/tiktok-browsing.md).
-Research output goes in `research/`, ideas in `ideas/`, results in `performance/`.
+Research output goes in `research/`, ideas in `ideas/`, scripts in `scripts/`, results in `performance/`.
 
 ## Class 1: Research (needs Claude in Chrome)
 
@@ -36,8 +36,22 @@ Each idea is saved in `ideas/YYYY-MM-DD-<slug>.md` with three sections:
 
 | Skill | Role |
 |---|---|
-| `video-project-manager` | Runs pitch → critic → objective, then decides. Approve: a filming brief for you. Revise: the pitch is redone from the critique and reviewed again (3 rounds max). |
+| `video-project-manager` | Runs pitch → critic → objective, then decides. Approve: a filming brief for you. Revise: the pitch is redone from the critique and reviewed again (3 rounds max). Then runs the script stage (at least 3 rounds) until the script is honed. |
 | `video-performance-review` | Same authority as the PM. Reviews each posted video at 2 and 7 days against the brief, and writes lessons and **binding rules** to `performance/lessons.md`. Every other skill reads them first, and the PM can't approve a pitch that breaks one. |
+
+## Class 3b: Script (works anywhere, reads the week's research)
+
+| Skill | Role |
+|---|---|
+| `video-script-writer` | Writes the word-for-word script (spoken lines, on-screen text, shots, timing) from the approved brief and this week's research |
+| `video-script-objective` | The referee: the script by the numbers against the research and the brief, and a test to settle it |
+| `video-script-advocate` | The optimist: the strongest honest case for why the script will work, and the lines to protect |
+| `video-script-critic` | The critic: where viewers will swipe away and why the script will fail, with the rewrite for each fix |
+
+The **project manager** runs the loop: writer → objective → why it will work → why it
+will fail → PM decision. It always revises in rounds 1 and 2, so every script gets
+**at least 3 rounds**, then approves once it's honed (6 rounds at most). Scripts are
+saved in `scripts/YYYY-MM-DD-<slug>.md`.
 
 ## Class 5: Outreach (Claude drafts, you send)
 
@@ -63,7 +77,7 @@ Rules for the whole team: [`shared/outreach-rules.md`](shared/outreach-rules.md)
 
 **One command:** *"Director, run the week."* (Monday is the full run, Wednesday is outreach, Thursday is trends plus any due reviews.)
 
-Typical flow: research → *"Project manager, decide my next video."* → film and post → *"Review my video"* at 2 days and 7 days → the lessons feed the next research and decision.
+Typical flow: research → *"Project manager, decide my next video."* → the script is honed over 3+ rounds → film and post → *"Review my video"* at 2 days and 7 days → the lessons feed the next research and decision.
 
 ## Dormant (not loaded)
 

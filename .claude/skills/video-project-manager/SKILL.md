@@ -128,6 +128,69 @@ applies.
 **After you post:** tell me the link and the date, and the performance reviewer
 will check it at 2 days and 7 days (`video-performance-review`).
 
+## Script stage: hone the script (at least 3 rounds)
+
+Once a brief is approved, you run the script the same way you ran the idea. Do this
+straight after the filming brief, or whenever the user or the director asks for the
+script.
+
+```
+approved brief + this week's research → script writer → objective → advocate → critic → PM decision
+                                                                                  ├─ round 1 or 2 → REVISE (always)
+                                                                                  └─ round 3+     → APPROVE, or REVISE again
+```
+
+**At least 3 rounds, no fewer.** Even a strong first draft gets revised in rounds 1
+and 2, so it keeps getting sharper. From round 3 on, approve as soon as the bar below
+is met. **At most 6 rounds.** If round 6 still isn't approved, stop and give the user
+the best version so far with the open concerns.
+
+### Each round
+
+1. **Script:** round 1 runs `video-script-writer` on the approved brief and this
+   week's research. In later rounds, run it again with this instruction: *"Revise the
+   script in `<file>` from round N's reviews and the PM's decision."*
+2. **Objective:** run `video-script-objective` on the current version.
+3. **Why it will work:** run `video-script-advocate`.
+4. **Why it will fail:** run `video-script-critic`.
+5. **Decide** (below), and record it under `## PM script decision, round N` in the
+   script file.
+
+Label every round's sections (`## Objective read, round 2`, `## Why it will work,
+round 2`, `## Why it will fail, round 2`) so the history stays readable. Run each
+skill fresh, following its own instructions. Don't soften the critic or pump up the
+advocate to finish faster. The binding rules from Round 0a apply to every round.
+
+### How to decide on a script
+
+Weigh all three, using the objective read as the tie-breaker on facts.
+
+- **Rounds 1 and 2: always REVISE.** Name the 2–4 changes that matter most: every
+  fatal or serious point from the critic, any brief beat the objective read found
+  missing, and the advocate's "protect these" lines that must survive.
+- **Round 3 and later: APPROVE** only if all of these hold:
+  - it follows **every binding rule** (check each by ID)
+  - no **fatal** objection is left, and every **serious** one is fixed, or the
+    objective read marks it disputed or unknown and the 48-hour test can check it
+  - it hits every must-hit beat in the filming brief
+  - it's within the brief's target length, and the payoff lands before the last 5 seconds
+  - the critic's newest objections are only minor, or repeat ones already answered.
+    That's the sign the script is honed.
+- Otherwise **REVISE** again, naming exactly what must change.
+
+Write each decision in 3–5 lines: the verdict, the deciding reasons, and which points
+are fixed, accepted as risks, or still open.
+
+### On APPROVE: the final script for the user
+
+Mark the script on `production/board.md` as **script approved**, and give the user:
+
+- the final script table (spoken lines, on-screen text, shots, timing)
+- **How it changed:** one line per round on what got better
+- **Why it will work:** the advocate's top 3, from the final round
+- **Why it might still fail:** the critic's remaining points, as accepted risks
+- **What to measure:** the objective read's 48-hour and 7-day test
+
 ## Rules
 
 - One decision per round, explained. No "it depends".
@@ -135,4 +198,4 @@ will check it at 2 days and 7 days (`video-performance-review`).
   skills show.
 - Keep the user's time in mind: the brief must fit on one screen and be something you
   can film from.
-- After delivering, offer: "Want me to write the full word-for-word script?"
+- After an approved brief, go on to the script stage unless the user says to stop.
