@@ -1,44 +1,55 @@
 # Red Tie Dad: voice profile
-_Updated 2026-12-11 from 0 videos, 0 captions, 0 replies, interview: no_
+_Updated 2026-12-12 from 0 videos, 0 captions, 0 replies, interview: yes_
 
-**Status: draft - not enough samples.** No transcripts, captions or replies of his were
-available, and the interview hasn't been done yet. Everything below comes from the brand
-description the team already uses, not from his real words. Treat it as a placeholder, and
-rebuild it as soon as there are 3–5 real samples.
+**Status: draft - interview done, no real samples yet.** Everything below comes from his own
+answers in the interview. Phrases, pace and sentence length still need 3–5 real transcripts.
 
 ## In one line
-A calm, warm dad teaching his kids (and other parents) life skills and character, by the
-golden rule.
+A normal, goofy, warm dad who shows what true masculinity looks like: not the toxic kind, but
+a guy who wants his family to succeed, wants a happy life, and lives out virtue for his wife
+and kids.
 
 ## Who he's talking to
-Not yet known (interview question 2). Working assumption: parents of young children, and
-the child in the video.
+A **16- or 17-year-old** who's nervous about the next phase of life. He wants them to know:
+- what to look for in books
+- who to look up to, judged by how those people treat others and the virtues they have
+- how to make decisions now based on the goals they want to reach later
 
-## How he talks (assumed until samples exist)
-- Calm and warm; never combative, smug or preachy
-- Signature format: the child asks, "Dad, can you…", and he teaches
-- Sentence length, pace, openers, sign-offs, humor: **unknown**
+## How he talks
+- **Openers:** with his kids he starts with a term of endearment. On camera, **"buddy"**.
+  "Sweetheart" is for his own kids only, never to address the audience.
+- **Humor:** a lot of it. **Goofy jokes and dad jokes.** Scripts should have room for one.
+- **When he disagrees:** he goes after the logic and reasoning, not the person, and takes it
+  apart with evidence that contradicts it.
+- **The feel he's after** (from three speakers he admires):
+  - thinks before he speaks, and gives depth in the answer
+  - concise, but backs it up with evidence
+  - feels like a conversation with a buddy
+- **Sign-off:** none yet. Watch for one in his first videos.
+- Sentence length and pace: unknown until there are transcripts.
 
 ## Words and phrases
-- **He says:** unknown. Don't invent catchphrases for him.
-- **He never says:** from the brand rules: insults, mocking any group, "men today…"
-  complaints, culture-war jabs.
+- **He says:** "buddy" (on camera)
+- **He never says:** God's name in vain; any profanity. Also never: "sweetheart" to the audience,
+  insults, mocking any group, "men today…" complaints.
 
 ## Captions and replies
-Unknown. The reply writer's general notes apply until there are samples.
+Replies: answer the reasoning with evidence, calmly, once. No sarcasm or pile-ons, per the
+reply writer's rules. Written style otherwise unknown.
+
+## Sounds like him / doesn't
+| Sounds like him | Doesn't sound like him |
+|---|---|
+| "Okay buddy, here's the thing." | "Hey sweetheart, let's talk." (to the audience) |
+| A dad joke, then the real point with a reason behind it | A lecture with no reason given |
+| "Here's why that doesn't hold up." | Swearing, or "Oh my God" |
 
 ## Lessons from results
 None yet. No video has been reviewed.
 
-## Open questions (the interview)
-1. How would you explain what Red Tie Dad is to a friend, in one or two sentences?
-2. Who are you picturing when you talk to the camera?
-3. What words or phrases do you say a lot? Any you'd never say?
-4. How do you open when you explain something to your kids?
-5. How do you sign off? Is there a line you want to be known for?
-6. How much humor, and what kind (dry, goofy, dad jokes)?
-7. How do you handle someone who disagrees with you?
-8. Three people whose way of talking you like, and what you like about it.
-
-**Collect next:** captions or transcripts of 3–5 of your own videos (or voice memos of you
-explaining something to your kids), and a few of your comment replies.
+## Open questions
+- Exact phrases he repeats, sentence length and pace: need 3–5 of his video transcripts
+- A sign-off line
+- The audience: the interview says 16- and 17-year-olds, while the research and the first
+  script were aimed at parents of young children. The project manager should confirm which
+  before the next pitch.
