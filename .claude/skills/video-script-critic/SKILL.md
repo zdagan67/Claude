@@ -40,6 +40,9 @@ Go through the script in order and keep only the objections that really apply:
 - **Payoff:** too late, too small, or not what the hook promised.
 - **Spoken lines:** lines that read like writing and will sound stiff on camera,
   jargon, tongue-twisters, too many words for the time.
+- **Doesn't sound like him:** lines that break `brand/voice-profile.md` (words he never
+  says, sentences far longer than his, an opener or sign-off that isn't his). Quote the
+  profile line it breaks.
 - **Length and pace:** over the brief's target, or far off the research's typical length.
 - **Brief check:** must-hit beats from the brief that the script misses or weakens.
 - **Brand risk:** anything preachy, smug, political or culture-war, or a line that

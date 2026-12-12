@@ -19,6 +19,12 @@ exist (written by `video-performance-review`). **Binding rules** there are
 mandatory, and **lessons** are strong guidance. The account's own baselines beat
 the niche's typical numbers. Every pitch must follow every binding rule, citing each rule's ID, and should build on what has worked for the account.
 
+## Sound like him
+
+Read `brand/voice-profile.md` (from `voice-profile-builder`) if it exists, and follow it:
+his sentence length, openers, sign-offs, phrases he uses and words he never says. If it's
+missing, say so and use the brand description above.
+
 ## 1. Gather the evidence
 
 Use whatever exists, in this order:

@@ -8,7 +8,7 @@
 4. Optional: sign in to TikTok in Chrome (needed only so the performance reviewer can read your TikTok Studio).
 
 Full details and the browsing rules are in [`shared/tiktok-browsing.md`](shared/tiktok-browsing.md).
-Research output goes in `research/`, ideas in `ideas/`, scripts in `scripts/`, results in `performance/`.
+Research output goes in `research/`, ideas in `ideas/`, scripts in `scripts/`, results in `performance/`, cross-posts in `distribution/`, and the voice profile in `brand/`.
 
 ## Class 1: Research (needs Claude in Chrome)
 
@@ -48,10 +48,22 @@ Each idea is saved in `ideas/YYYY-MM-DD-<slug>.md` with three sections:
 | `video-script-advocate` | The optimist: the strongest honest case for why the script will work, and the lines to protect |
 | `video-script-critic` | The critic: where viewers will swipe away and why the script will fail, with the rewrite for each fix |
 
+Also on the video team: `voice-profile-builder` captures how Red Tie Dad really talks (from
+a short interview and his real transcripts) in `brand/voice-profile.md`. Every writer follows
+it and the script critic checks against it. The project manager decides when to build or
+update it.
+
 The **project manager** runs the loop: writer → objective → why it will work → why it
 will fail → PM decision. It always revises in rounds 1 and 2, so every script gets
 **at least 3 rounds**, then approves once it's honed (6 rounds at most). Scripts are
 saved in `scripts/YYYY-MM-DD-<slug>.md`.
+
+## Class 6: Distribution (Claude drafts, you post)
+
+| Skill | Role |
+|---|---|
+| `content-repurposer` | Worker: turns a posted TikTok into Instagram Reels, YouTube Shorts, Facebook Reels, a Pinterest pin and a newsletter section, each written for its platform, with the clean-file and music-rights checks |
+| `distribution-manager` | Project manager, same authority as the video PM: picks at most 2 videos a week, checks and approves every version, hands you "Post these", and logs which platforms work in `distribution/results.md` |
 
 ## Class 5: Outreach (Claude drafts, you send)
 
@@ -73,11 +85,11 @@ Rules for the whole team: [`shared/outreach-rules.md`](shared/outreach-rules.md)
 
 | Skill | Role |
 |---|---|
-| `director-of-production` | Runs everything with one command: due reviews first, then the trend forecast and research refresh (when stale), then the project manager. Keeps `production/board.md` and gives you one weekly briefing with a to-do list. Decides what runs and when, but never overrules the PM or the binding rules. |
+| `director-of-production` | Runs everything with one command: due reviews first, then the trend forecast and research refresh (when stale), then the project manager, then the distribution manager. Keeps `production/board.md` and gives you one weekly briefing with a to-do list. Decides what runs and when, but never overrules the PM or the binding rules. |
 
 **One command:** *"Director, run the week."* (Monday is the full run, Wednesday is outreach, Thursday is trends plus any due reviews.)
 
-Typical flow: research → *"Project manager, decide my next video."* → the script is honed over 3+ rounds → film and post → *"Review my video"* at 2 days and 7 days → the lessons feed the next research and decision.
+Typical flow: research → *"Project manager, decide my next video."* → the script is honed over 3+ rounds → film and post → the distribution manager cross-posts it → *"Review my video"* at 2 days and 7 days → the lessons feed the next research and decision.
 
 ## Dormant (not loaded)
 
