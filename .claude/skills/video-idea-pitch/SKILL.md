@@ -60,7 +60,9 @@ Generate 3–5 candidates quickly, then choose **one**. Score each candidate 1�
 - **Proof:** how strongly the research shows this topic, hook type, format and
   sound working (top-50 videos count most)
 - **Gap:** high engagement but few strong videos on it, so there's room to stand out
-- **Brand fit:** warm, practical, golden rule, "Dad, can you…"
+- **Brand fit:** warm, practical, golden rule; speaks to a teenager looking for a role
+  model (the main audience) or the parent pointing them there (`brand/voice-profile.md`).
+  News, politics and society topics fit when there's a clear teen angle and the guardrails hold
 - **Doability:** one person can film it this week with a phone
 - **Merch path:** a natural link to ties or the ebook (a bonus, never forced)
 

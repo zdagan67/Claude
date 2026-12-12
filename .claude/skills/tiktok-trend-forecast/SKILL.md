@@ -60,6 +60,9 @@ order: views, the posting date, and the topic in a few words. That gives you
   #goldenrule #selfimprovement
 - **Parenthood:** #dadtok #fatherhood #dadadvice #girldad #boydad #raisingkids
   #parentingtips #lifeskills
+- **Teens (the main audience, across all three pillars):** #adviceforteens #teenadvice
+  #lifeadvice #adviceforyoungmen #youngmen #rolemodel #highschool #seniortips. For each
+  trend, note whether teens are part of it, and give the teen angle as well as the parent one.
 
 Add any new tags you meet more than twice in this run, and mark them `new`.
 

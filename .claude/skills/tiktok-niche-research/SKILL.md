@@ -54,6 +54,11 @@ Use these hashtags and phrases, and add any good ones you discover along the way
   #manners
 - **Values and faith:** #conservative #traditionalvalues #biblicalmanhood
   #christianmen #family #marriageadvice #goldenrule
+- **Teens looking for role models** (the main audience: 16- and 17-year-olds, see
+  `brand/voice-profile.md`): #adviceforteens #teenadvice #lifeadvice #adviceforyoungmen
+  #youngmen #rolemodel #booksforyoungmen #booktok #highschool #seniortips #firstjob
+  #collegeadvice. These are new and untested: note which ones actually lead to advice
+  videos teens watch, and drop the rest next time.
 
 ## 2a. Collecting with a browser
 
