@@ -70,6 +70,11 @@ taking roughly the first 10–15 of each:
    #biblicalmanhood #faithandfamily #conservativefamily
 3. **Virtuous living:** #virtue #integrity #stoicism #gentleman #howtobeaman
    #character #goldenrule #selfdiscipline
+4. **Teens looking for role models** (the main audience: 16- and 17-year-olds, see
+   `brand/voice-profile.md`): #adviceforteens #teenadvice #lifeadvice #adviceforyoungmen
+   #youngmen #rolemodel #booksforyoungmen #booktok #highschool #seniortips #firstjob
+   #collegeadvice. These are new and untested: note which ones actually lead to advice
+   videos teens watch, and drop the rest next time.
 
 Note the date, the region shown, and whether you were logged in, since all three
 change what "most relevant" returns.

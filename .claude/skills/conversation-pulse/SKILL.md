@@ -72,6 +72,7 @@ posts and their top comments.
 | Virtue and character | r/Stoicism, r/selfimprovement, r/getdisciplined, r/Christianity, r/TrueChristian, r/Catholicism |
 | Marriage and family | r/Marriage, r/Advice |
 | Politics and society | r/moderatepolitics, r/Conservative, r/politics, r/NeutralPolitics |
+| Teens (the main audience) | r/teenagers, r/college, r/AskOldPeople (advice to the young), r/booksuggestions. Read public posts only, and never record any teen's username or personal details. |
 
 **Read across viewpoints on purpose.** For masculinity, read both r/AskMen or
 r/Conservative threads and r/MensLib. For politics, read conservative, liberal and
@@ -141,6 +142,13 @@ the courts, elections, big cultural moments).
   opinion. If outlets disagree on facts, say so.
 
 ## 3. Find the remark-worthy moments
+
+Red Tie Dad speaks mainly to **teenagers looking for role models**, and to the parents
+pointing them there. For every news or politics moment, give the **teen angle** (what it
+means for a 16- or 17-year-old, and the decision or virtue it teaches) as well as the
+parent angle. Moments that touch teens directly (phones and social media, school, first
+jobs, college, money, who to look up to) score higher on relevance.
+
 
 Pick the **5 best moments** for Red Tie Dad to speak to. Score each one 1–5 on:
 - **Relevance:** it touches fatherhood, character or family
