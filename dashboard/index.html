@@ -53,7 +53,7 @@ header .lede{color:#c9c6c0}
 
 /* commands */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin-top:22px}
-.c{background:var(--card);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.c{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
 .c .say{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;gap:8px;align-items:center}
 .c .say code{flex:1}
 .c .say button{min-height:40px;padding:6px 12px;font-size:14px}
@@ -61,8 +61,6 @@ header .lede{color:#c9c6c0}
 .tag.web{color:var(--red);font-weight:600}
 .copied{background:var(--ink)!important;color:var(--bg)!important;border-color:var(--ink)!important}
 
-/* classes */
-.classes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:22px}
 .cls{border-top:4px solid var(--ink);padding-top:12px}
 .cls.lead{border-top-color:var(--red)}
 .cls h3{font-family:'Playfair Display',Georgia,serif;font-size:22px}
@@ -95,6 +93,41 @@ textarea{width:100%;min-height:120px;font:15px/1.4 ui-monospace,Menlo,monospace;
 .folders div{background:var(--card);border-radius:10px;padding:12px 14px;font-size:14px}
 .folders code{display:block;font-weight:700;color:var(--ink);font-size:15px}
 footer{color:var(--soft);font-size:13px}
+/* nav */
+nav.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav.top .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:14px 12px;border-bottom:3px solid transparent;min-height:44px}
+nav.top a:hover{border-bottom-color:var(--red)}
+/* team map */
+.boss{max-width:420px;margin:26px auto 0;background:var(--red);color:#fff;border-radius:16px;padding:18px 20px;text-align:center}
+.boss h3{font-family:'Playfair Display',Georgia,serif;font-size:24px}
+.boss p{color:#ffe3e4;font-size:14px}
+.boss .say{margin-top:12px;display:flex;gap:8px;align-items:center;background:rgba(0,0,0,.18);border-radius:10px;padding:8px 8px 8px 12px;text-align:start}
+.boss .say code{flex:1;color:#fff}
+.boss .say button{min-height:40px;padding:6px 12px;font-size:14px}
+.trunk{width:3px;height:26px;background:var(--line);margin:0 auto}
+.teams{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;border-top:3px solid var(--line);padding-top:22px;position:relative}
+.team{background:var(--card);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;position:relative}
+.team::before{content:"";position:absolute;top:-25px;left:50%;width:3px;height:22px;background:var(--line)}
+.team h3{font-family:'Playfair Display',Georgia,serif;font-size:21px}
+.mgr{background:var(--band);color:var(--bandink);border-radius:10px;padding:10px 12px}
+.mgr b{display:block;font-size:15px}
+.mgr span{font-size:13px;color:#c9c6c0}
+.mgr.rules{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.mgr.rules span{color:var(--soft)}
+.workers{list-style:none;margin:0;padding:0 0 0 14px;border-left:3px solid var(--line);display:grid;gap:8px}
+.workers li{font-size:14px;line-height:1.35}
+.workers li b{display:block;font-size:14px}
+.workers li span{color:var(--soft);font-size:13px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;font-size:13px;color:var(--soft)}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+details.more{margin-top:18px}
+details.more summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:8px;color:var(--red)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:20px;counter-reset:h}
+.how div{background:var(--card);border-radius:12px;padding:14px 16px;font-size:15px}
+.how div::before{counter-increment:h;content:counter(h);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;font-size:14px;margin-bottom:6px}
+@media(min-width:1100px){.teams{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:1099px){.teams{border-top:0;padding-top:0}.team::before{display:none}.trunk{height:14px}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -113,7 +146,7 @@ footer{color:var(--soft);font-size:13px}
 <div class="cmd">
 <code>Director, run the week.</code>
 <button class="go" data-copy="Director, run the week.">Copy</button>
-<small style="flex-basis:100%">Runs due reviews, trends, research and the project manager, then briefs you with a to-do list.</small>
+<small style="flex-basis:100%">Runs reviews, research, the next video and script, cross-posting and outreach, then gives you one to-do list.</small>
 </div>
 </div>
 <div>
@@ -123,15 +156,31 @@ footer{color:var(--soft);font-size:13px}
 </div>
 </header>
 
-<section class="band">
+<nav class="top" aria-label="Sections"><div class="wrap"><a href="#start">Start here</a><a href="#map">Team map</a><a href="#cmds-sec">Commands</a><a href="#rhythm">Weekly rhythm</a><a href="#setup-sec">Setup</a><a href="#board">Board</a><a href="#files">Files</a></div></nav>
+
+<section class="band" id="start">
 <div class="wrap">
-<h2>Commands</h2>
-<p class="lede">The ones marked <span class="tag web">needs Chrome</span> run in the Claude desktop app with Claude in Chrome connected.</p>
-<div class="grid" id="cmds"></div>
+<h2>How it works, in four steps</h2>
+<p class="lede">You don't need to remember any skill names. Just talk to the director, and it hands the work to the right team.</p>
+<div class="how">
+<div><b>Copy a command</b><br>Tap Copy on any card below.</div>
+<div><b>Paste it into Claude</b><br>In the Claude desktop app, with this project open.</div>
+<div><b>Answer any questions</b><br>Stay nearby the first time, in case a page asks you to prove you're human.</div>
+<div><b>Do your to-do list</b><br>Film, post, and send the messages it hands you. Claude never posts for you.</div>
+</div>
 </div>
 </section>
 
-<section class="band" style="background:var(--card)">
+<section class="band" id="cmds-sec" style="background:var(--card)">
+<div class="wrap">
+<h2>Commands</h2>
+<p class="lede">The four you'll use most. The ones marked <span class="tag web">needs Chrome</span> need Claude in Chrome connected.</p>
+<div class="grid" id="cmds"></div>
+<details class="more"><summary>All other commands</summary><div class="grid" id="cmds2"></div></details>
+</div>
+</section>
+
+<section class="band" id="rhythm">
 <div class="wrap">
 <h2>Your weekly rhythm</h2>
 <p class="lede">Three short runs a week: Monday for content, Wednesday for outreach, Thursday for trends. Reviews happen 2 and 7 days after each post.</p>
@@ -139,17 +188,24 @@ footer{color:var(--soft);font-size:13px}
 </div>
 </section>
 
-<section class="band">
+<section class="band" id="map">
 <div class="wrap">
-<h2>The team</h2>
-<p class="lede">Twenty-two skills in five groups. The project manager and the performance reviewer have equal authority, and the reviewer's binding rules apply to everyone.</p>
-<div class="classes" id="classes"></div>
+<h2>Team map</h2>
+<p class="lede">Who answers to whom. The director runs the week and decides what runs when. Each team's manager decides what's good enough, and the workers do the work. The performance reviewer's rules apply to everyone.</p>
+<div class="boss">
+<h3>Director of Production</h3>
+<p>Runs the whole week, keeps the board, and gives you one briefing.</p>
+<div class="say"><code>Director, run the week.</code><button data-copy="Director, run the week.">Copy</button></div>
+</div>
+<div class="trunk"></div>
+<div class="teams" id="teams"></div>
+<div class="legend"><span><i style="background:var(--red)"></i>Director</span><span><i style="background:var(--band)"></i>Manager</span><span><i style="border:2px solid var(--ink)"></i>Sets rules for everyone</span><span><i style="background:var(--line)"></i>Worker</span></div>
 </div>
 </section>
 
 <section class="band" style="background:var(--card)">
 <div class="wrap two">
-<div>
+<div id="setup-sec">
 <h2>Setup checklist</h2>
 <p class="lede">Do these once on your computer. Ticks are saved in this browser.</p>
 <div class="prog"><i id="bar"></i></div>
@@ -166,10 +222,10 @@ footer{color:var(--soft);font-size:13px}
 </div>
 </section>
 
-<section class="band">
+<section class="band" id="files">
 <div class="wrap">
 <h2>Where everything is saved</h2>
-<p class="lede">All in your GitHub repository, on the <code>main</code> branch.</p>
+<p class="lede">All in your GitHub repository, on the <code>main</code> branch. The director pushes the week's work here after every run. Outreach files stay on your computer, because the repository is public.</p>
 <div class="folders" id="folders"></div>
 </div>
 </section>
@@ -179,19 +235,18 @@ footer{color:var(--soft);font-size:13px}
 <script>
 {
 const loop=[
- ['Trends and research','Official TikTok pages: what is rising, top videos, hooks, sounds'],
- ['Pitch','The case for your next video'],
- ['Critic','The case against it'],
- ['Objective read','Just the facts, plus a test'],
- ['Project manager decides','Approve, or send it back to revise (3 rounds max)'],
- ['You film and post','Using the filming brief: hook, beats, caption, hashtags','you'],
- ['Reviews at 2 and 7 days','Real numbers vs the brief, then lessons and rules']
+ ['Research','What\u2019s rising, top videos, hooks, sounds, the week\u2019s conversations'],
+ ['Pick the video','Pitch, critic and neutral read, then the manager decides'],
+ ['Hone the script','Written, then reviewed and rewritten at least 3 times'],
+ ['You film and post','From the approved script','you'],
+ ['Cross-post','Reels, Shorts and Pinterest versions, ready to paste'],
+ ['Reviews at 2 and 7 days','Real numbers vs the plan, then lessons and rules']
 ];
 document.getElementById('loop').innerHTML=loop.map(([b,s,c])=>`<li class="${c||''}"><div><b>${b}</b><span>${s}</span></div></li>`).join('');
 
 const cmds=[
  ['Run everything','Director, run the week.','director-of-production',1,'Monday for the full run, Thursday for trends plus any due reviews.'],
- ['Decide my next video','Project manager, decide my next video.','video-project-manager',0,'Pitch, critic and objective read, then a filming brief.'],
+ ['Decide my next video','Project manager, decide my next video.','video-project-manager',0,'Picks the video, then hones the script over at least 3 rounds.'],
  ['Review a posted video','Review my video. Here is the link and the date I posted it.','video-performance-review',0,'At 2 days and 7 days. It can read TikTok Studio if you let it.'],
  ['Trend forecast','Run the trend forecast.','tiktok-trend-forecast',1,'What is rising in conservative politics, virtue and parenthood.'],
  ['What to sell','Run the product market scout.','product-market-scout',1,'Products that fit the brand and the people, on and off TikTok, who already buy them, with a cheap first test.'],
@@ -210,21 +265,47 @@ const cmds=[
  ['Cross-post my video','Distribution manager, what should I cross-post?','distribution-manager',0,'Reels, Shorts and Pinterest versions, ready to paste.'],
  ['Build my voice profile','Build my voice profile.','voice-profile-builder',0,'A short interview plus your real transcripts, so scripts sound like you.']
 ];
-document.getElementById('cmds').innerHTML=cmds.map(([t,say,sk,web,note],i)=>`<div class="c"><h3>${t}</h3><p class="tag">${note}</p><div class="say"><code>${say}</code><button data-copy="${say.replace(/"/g,'&quot;')}">Copy</button></div><p class="tag ${web?'web':''}">${web?'Needs Chrome · ':''}${sk}</p></div>`).join('');
+const card=([t,say,sk,web,note])=>`<div class="c"><h3>${t}</h3><p class="tag">${note}</p><div class="say"><code>${say}</code><button data-copy="${say.replace(/"/g,'&quot;')}">Copy</button></div><p class="tag ${web?'web':''}">${web?'Needs Chrome · ':''}${sk}</p></div>`;
+const top=['Director, run the week.','Project manager, decide my next video.','Review my video. Here is the link and the date I posted it.','Distribution manager, what should I cross-post?'];
+document.getElementById('cmds').innerHTML=top.map(t=>card(cmds.find(c=>c[1]===t))).join('');
+document.getElementById('cmds2').innerHTML=cmds.filter(c=>!top.includes(c[1])).map(card).join('');
 
-const week=[['Mon','Full run: reviews, trends, research if stale, next video',1],['Tue','Film this week’s video'],['Wed','Post it. Outreach: replies and messages',1],['Thu','Trends plus due reviews',1],['Fri','2-day review if you posted Wed'],['Sat','Rest'],['Sun','Rest']];
+const week=[['Mon','Full run: reviews, trends, research if stale, next video',1],['Tue','Film this week’s video'],['Wed','Post it. Cross-post last week\u2019s. Outreach: replies and messages',1],['Thu','Trends plus due reviews',1],['Fri','2-day review if you posted Wed'],['Sat','Rest'],['Sun','Rest']];
 document.getElementById('week').innerHTML=week.map(([d,t,on])=>`<div class="day ${on?'on':''}"><b>${d}</b>${t}</div>`).join('');
 
-const classes=[
- ['Research','Needs Chrome',[['Niche research','tiktok-niche-research'],['Sound research','tiktok-sound-research'],['Caption research','tiktok-caption-research'],['Trend forecast','tiktok-trend-forecast'],['Conversation pulse','conversation-pulse'],['Product market scout','product-market-scout']]],
- ['Ideas','Works anywhere',[['Pitch','video-idea-pitch'],['Critic','video-idea-critic'],['Objective read','video-idea-objective']]],
- ['Script','Honed over 3+ rounds',[['Voice profile','voice-profile-builder'],['Script writer','video-script-writer'],['Objective read','video-script-objective'],['Why it will work','video-script-advocate'],['Why it will fail','video-script-critic']]],
- ['Decision','Equal authority',[['Project manager','video-project-manager'],['Performance reviewer','video-performance-review']]],
- ['Distribution','Claude drafts, you post',[['Content repurposer','content-repurposer'],['Distribution manager','distribution-manager']]],
- ['Outreach','Claude drafts, you send',[['Community listener','community-listener'],['Reply writer','reply-writer'],['Collaborator scout','collaborator-scout'],['Opportunity scout','opportunity-scout'],['Outreach writer','outreach-writer'],['Media kit builder','media-kit-builder'],['Outreach critic','outreach-critic'],['Outreach manager','outreach-manager'],['Relationship tracker','relationship-tracker']]],
- ['Operations','Runs the schedule',[['Director of Production','director-of-production'],['Browsing guide','shared/tiktok-browsing.md']],1]
+const teams=[
+ ['Research',null,'Reports straight to the director',[
+  ['Trend forecast','What’s rising on TikTok, twice a week'],
+  ['Conversation pulse','What Reddit and the news are saying this week'],
+  ['Niche research','The top videos and why they worked'],
+  ['Sound research','What the top videos sound like'],
+  ['Caption research','Their hooks, captions and hashtags'],
+  ['Product market scout','What to sell, and who already buys it']]],
+ ['Video','Project manager','Picks the video and approves the script',[
+  ['Idea pitch','The case for a video idea'],
+  ['Idea critic','The case against it'],
+  ['Idea neutral read','Just the facts, plus a test'],
+  ['Voice profile','How you really talk, so scripts sound like you'],
+  ['Script writer','The script, word for word'],
+  ['Script neutral read','The script by the numbers'],
+  ['Why it will work','The case for the script'],
+  ['Why it will fail','Where viewers will swipe away, with fixes']]],
+ ['Results','Performance reviewer','Same rank as the managers. Its rules bind everyone',[
+  ['2-day and 7-day reviews','Real numbers against the plan'],
+  ['Lessons and rules','What every skill must follow next time']],1],
+ ['Distribution','Distribution manager','Picks 2 videos a week and approves every version',[
+  ['Content repurposer','Reels, Shorts, Facebook, Pinterest and newsletter versions']]],
+ ['Outreach','Outreach manager','Picks the week’s targets and approves every message',[
+  ['Community listener','What your comments are saying'],
+  ['Reply writer','Replies for you to post'],
+  ['Collaborator scout','Creators to team up with'],
+  ['Opportunity scout','Podcasts, press and groups'],
+  ['Outreach writer','Messages and pitches for you to send'],
+  ['Media kit builder','Your one-page media kit'],
+  ['Outreach critic','Checks every message before you see it'],
+  ['Relationship tracker','Who you contacted, follow-ups, and outreach rules']]]
 ];
-document.getElementById('classes').innerHTML=classes.map(([h,sub,items,lead])=>`<div class="cls ${lead?'lead':''}"><h3>${h}</h3><p class="tag">${sub}</p><ul>${items.map(([n,c])=>`<li>${n}<br><code>${c}</code></li>`).join('')}</ul></div>`).join('');
+document.getElementById('teams').innerHTML=teams.map(([h,m,role,ws,rules])=>`<div class="team"><h3>${h} team</h3>${m?`<div class="mgr ${rules?'rules':''}"><b>${m}</b><span>${role}</span></div>`:`<p class="tag">${role}</p>`}<ul class="workers">${ws.map(([n,d])=>`<li><b>${n}</b><span>${d}</span></li>`).join('')}</ul></div>`).join('');
 
 const setup=['Install the Claude desktop app and sign in','Install the Claude in Chrome extension and sign in with the same account','In the extension, allow tiktok.com, www.tiktok.com, ads.tiktok.com and reddit.com','Open your repository in the desktop app, on the main branch (it updates itself)','Optional: sign in to TikTok in Chrome, so the reviewer can read TikTok Studio','First run: say “Director, run the week.” and stay nearby for CAPTCHAs'];
 let done={};try{done=JSON.parse(localStorage.getItem('rtd-setup')||'{}')}catch(e){}
@@ -234,7 +315,7 @@ const bar=()=>{const n=sEl.querySelectorAll('input:checked').length;document.get
 sEl.addEventListener('change',e=>{done[e.target.id]=e.target.checked;try{localStorage.setItem('rtd-setup',JSON.stringify(done))}catch(x){}bar()});
 bar();
 
-const folders=[['.claude/skills/','All twenty-two skills, the shared guides and the README'],['research/','Collections, research reports, trend snapshots, weekly pulse'],['ideas/','Each pitch with its critique, objective read and PM decision'],['performance/','The review log, lessons and binding rules'],['outreach/','Comments, prospects, drafts, the tracker and outreach rules'],['production/','The Director’s board'],['dashboard/','This page']];
+const folders=[['.claude/skills/','All the skills, the shared guides and the README'],['research/','Collections, research reports, trend snapshots, weekly pulse'],['ideas/','Each pitch with its critique, objective read and PM decision'],['performance/','The review log, lessons and binding rules'],['outreach/','Comments, prospects, drafts and the tracker (kept on your computer)'],['scripts/','Each script with every round of reviews'],['distribution/','Reels, Shorts and Pinterest versions, and what worked'],['brand/','Your voice profile'],['production/','The Director’s board'],['dashboard/','This page']];
 document.getElementById('folders').innerHTML=folders.map(([f,t])=>`<div><code>${f}</code>${t}</div>`).join('');
 
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copy);const o=b.textContent;b.textContent='Copied';b.classList.add('copied');setTimeout(()=>{b.textContent=o;b.classList.remove('copied')},1400)}catch(x){b.textContent='Select and copy'}});
