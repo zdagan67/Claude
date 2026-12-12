@@ -10,7 +10,11 @@ a guy who wants his family to succeed, wants a happy life, and lives out virtue 
 and kids.
 
 ## Who he's talking to
-A **16- or 17-year-old** who's nervous about the next phase of life. He wants them to know:
+- **Mainly: teenagers** looking for positive role models. He pictures a **16- or 17-year-old**
+  who's nervous about the next phase of life.
+- **Also: dads and moms** who want to point their children in that direction.
+
+He wants the teenager to know:
 - what to look for in books
 - who to look up to, judged by how those people treat others and the virtues they have
 - how to make decisions now based on the goals they want to reach later
@@ -50,6 +54,3 @@ None yet. No video has been reviewed.
 ## Open questions
 - Exact phrases he repeats, sentence length and pace: need 3–5 of his video transcripts
 - A sign-off line
-- The audience: the interview says 16- and 17-year-olds, while the research and the first
-  script were aimed at parents of young children. The project manager should confirm which
-  before the next pitch.
