@@ -1,4 +1,94 @@
-# Dad, can you teach me what to say when I don't like a gift? - script (version 3, approved)
+# What to say when you don't love a gift - script (version 4, approved, teen audience)
+_Reworked 2026-12-12 for the main audience in `brand/voice-profile.md`: teenagers looking for
+a role model, plus their parents. Built on versions 1–3 below and their 3 rounds of reviews,
+then reviewed again in round 4. Research dated 2026-12-11._
+
+**Target length:** about 43 seconds (104 spoken words at about 2.5 words per second, plus pauses)
+**Promise to the viewer:** how to take a gift you don't love, without lying, and why it matters.
+
+| Time | Spoken (word for word) | On screen (text) | Shot |
+|---|---|---|---|
+| 0:00–0:04 | "Okay buddy. You just opened a gift you don't love." | **3 things to say when you don't love a gift** (from the first frame) | You, holding up a pair of striped socks, deadpan |
+| 0:04–0:08 | "And no, you don't have to lie to be kind." | You don't have to lie to be kind | You, eye level |
+| 0:08–0:12 | "One: smile first. Your face answers before your mouth does." | 1. Smile first | You, a small smile |
+| 0:12–0:18 | "Two: thank them for the thought. 'Thank you for thinking of me.' That's always true." | 2. Thank them for the thought | You |
+| 0:18–0:24 | "Three: find one thing you really do like, and say it. 'These are actually really warm.'" | 3. Say one true thing | You, the socks |
+| 0:24–0:27 | *(Socks on your hands like puppets.)* "Honestly? Pretty sock-cessful." *(beat)* "I'll see myself out." | — | Wider, goofy |
+| 0:27–0:36 | "Here's why. People judge your character on the small stuff. How you take a gift shows how you'll treat them when it counts." | People judge your character on the small stuff | You, straight to camera, serious |
+| 0:36–0:40 | "Be the person they're glad they shopped for." | — | You |
+| 0:40–0:43 | "Save this for Christmas morning." | Save this for Christmas morning | You |
+
+**Delivery notes:** talk to one teenager, like a big brother who's also a dad. Play the joke
+straight, then drop into a calmer, serious voice for "Here's why." No intro, no music.
+**Caption:** "You don't have to lie to be kind. Save this for Christmas morning."
+**Hashtags:** #gentleman #dadadvice #dadsoftiktok #fyp
+**Sound:** your voice only. No music.
+**Kids on camera:** none. You're talking straight to the viewer.
+
+## Changes in version 4
+- **Audience:** now speaks straight to a teenager ("Okay buddy"), not to a little kid asking
+  a question. The child's lines and the practice beat are gone, and so is Plan B.
+- **Humor:** added a dad joke at 0:24, from the interview ("a lot of goofy jokes and dad jokes").
+- **The reason behind it:** added "People judge your character on the small stuff", which fits
+  what he wants teens to learn (who to look up to, judged by how they treat others).
+- **Hashtags:** switched to the caption research's "manners and character" set, which isn't
+  only for parents.
+- **Kept, as protected:** "You don't have to lie to be kind" and the three true steps.
+  "Say it back" was cut, because "I love you" lands differently from a dad to a teen viewer.
+
+## Research behind the choices
+- **On-screen how-to promise from frame one:** how-to promises were 8 videos, median 64K likes,
+  23% saves; questions were 11 videos, median 2K (caption report). Version 4 drops the spoken
+  question, so the untested "Dad, can you…" opener is no longer a risk here.
+- **Teaching gets kept and shared:** 18% vs 6% save rate, 17% vs 6% share rate (caption report).
+- **Talking clips are crowded** (78 videos, median 4K likes, sound report), so the socks give
+  you something to show, and the joke changes the picture at 0:24.
+- **No research on teens yet.** The 2026-12-11 research searched only dad, faith and virtue
+  tags. The research skills now include teen tags, from the next run.
+
+## Binding rules followed
+None exist yet.
+
+## Objective read, round 4
+| Measure | This script | Research or brief | Source |
+|---|---|---|---|
+| Length | ~43 s | Not measurable | All reports |
+| Spoken words | 104 | — | — |
+| Hook | 10 words, ~4 s, plus on-screen promise at 0:00 | How-to promise: median 64K | Caption report |
+| Time to payoff | 3 steps done by 0:24; the reason at 0:27–0:36 | Before the last 5 s | Writer's rules |
+| Hashtags | 4 | Usual 3–5 | Caption report |
+| Kids on camera | None | — | — |
+
+- **Brief check:** the 3 true steps and "you don't have to lie to be kind" are kept. The brief's
+  practice beat is removed on purpose, because the audience changed.
+- **Voice check:** "buddy" on camera, a dad joke, no profanity, a reason given: all match the
+  voice profile.
+- **Unknown:** how teens respond (no teen research yet), and how the joke lands on camera.
+
+## Why it will work, round 4
+1. **It now talks to the person he pictures,** a 16- or 17-year-old, in his own words ("buddy").
+2. **The joke at 0:24 changes the picture right when talking clips lose people,** and it's his
+   real style.
+3. **"People judge your character on the small stuff"** gives a teen a reason, not a rule.
+   That's the depth-plus-reason feel he wants.
+**Protect:** "You don't have to lie to be kind"; the joke; "Here's why."
+
+## Why it will fail, round 4
+1. **Minor:** "Okay buddy" could read as talking down to an older teen. Watch the comments.
+2. **Minor:** a dad talking to camera is the crowded format (median 4K likes). The socks and
+   the joke help, but it's still mostly talking.
+3. **Minor:** the hashtags are dad-heavy, so it may mostly reach parents at first. Fine for now,
+   since parents are the second audience.
+**What would change my mind:** a big drop in the first 3 seconds would point at the opener.
+
+## PM script decision, round 4
+**APPROVE.** Same lesson and evidence as the approved version 3, now aimed at the main
+audience. No fatal or serious points; the minor ones are accepted risks and can be read in the
+48-hour numbers. Film by Sunday, December 13, post by Tuesday, December 15.
+
+---
+
+## Version 3 (approved for parents of young kids, replaced by version 4)
 _Written 2026-12-11 from `ideas/2026-12-11-gift-what-to-say.md` and research dated 2026-12-11.
 Voice profile: draft only (no real samples yet), so the voice is the brand description's.
 Read every line aloud once and change any word you wouldn't say._

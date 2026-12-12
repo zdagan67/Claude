@@ -116,3 +116,10 @@ voice, no music.
 **Risks accepted:** the untested "Dad, can you…" opener; a tight window.
 
 **Script:** honed over 3 rounds in `scripts/2026-12-11-gift-what-to-say.md`.
+
+## PM update, 2026-12-12: audience changed to teenagers
+
+The voice profile interview set the main audience as teenagers looking for role models, with
+parents second. The script was reworked (version 4, approved): Dad speaks straight to a teen
+viewer, no child on camera, a dad joke added, and the reason behind the lesson made explicit.
+Hashtags: #gentleman #dadadvice #dadsoftiktok #fyp. The filming date and lesson are unchanged.
