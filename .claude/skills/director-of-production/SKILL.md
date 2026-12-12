@@ -30,7 +30,7 @@ Don't settle it quietly.
 | `video-project-manager` | Runs pitch → critic → objective, then approves the filming brief; then hones the script over at least 3 rounds | no |
 | `video-script-writer`, `video-script-objective`, `video-script-advocate`, `video-script-critic` | The script team: writes the script from the week's research, then the neutral read, why it will work and why it will fail | no |
 | `voice-profile-builder` | Worker on the video team: Red Tie Dad's voice profile, which every writer follows (the PM decides when to update it) | optional |
-| `distribution-manager` | Runs the distribution team (`content-repurposer`) and approves each week's Reels, Shorts, Facebook and Pinterest versions | no |
+| `distribution-manager` | Runs the distribution team (`content-repurposer`, `daily-post-maker`) and approves each week's Reels, Shorts, Facebook and Pinterest versions and the 7 daily picture posts | no |
 | `video-performance-review` | 2-day and 7-day reviews; writes the binding rules | optional (TikTok Studio) |
 | `outreach-manager` | Runs the outreach team (listener, replies, scouts, writer, critic) and approves the week's messages | partly |
 | `relationship-tracker` | Logs outreach and writes the outreach binding rules | no |
@@ -90,7 +90,8 @@ Do these in order. Skip any step that isn't due, and say that you skipped it.
    (at least 3 rounds: writer, then the objective read, why it will work and why it
    will fail, then the PM's decision).
 6. **Distribution:** if any posted video isn't repurposed yet, run `distribution-manager`.
-   It picks at most 2 videos a week and hands the user a "Post these" list.
+   It picks at most 2 videos a week and hands the user a "Post these" list. On the Monday
+   run, once the week's video is approved, it also makes the week's 7 daily picture posts.
 7. **Outreach** (the Wednesday run, or any run where it's due): run `outreach-manager`. It
    puts replying to comments first, and holds off on new outreach until there are 5 posted
    videos. Ask `relationship-tracker` for follow-ups due.
