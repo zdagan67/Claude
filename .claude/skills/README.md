@@ -63,7 +63,6 @@ saved in `scripts/YYYY-MM-DD-<slug>.md`.
 | Skill | Role |
 |---|---|
 | `content-repurposer` | Worker: turns a posted TikTok into Instagram Reels, YouTube Shorts, Facebook Reels, a Pinterest pin and a newsletter section, each written for its platform, with the clean-file and music-rights checks |
-| `daily-post-maker` | Worker: a picture post a day on the week's topic (quote cards and short carousels in the brand colors), every quote checked against a reliable source, rendered with Chrome |
 | `distribution-manager` | Project manager, same authority as the video PM: picks at most 2 videos a week, checks and approves every version, hands you "Post these", and logs which platforms work in `distribution/results.md` |
 
 ## Class 5: Outreach (Claude drafts, you send)
