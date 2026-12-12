@@ -12,8 +12,8 @@ before the first TikTok step.
 3. In the extension's settings, **allow these sites:** `tiktok.com`, `www.tiktok.com`
    and `ads.tiktok.com` (the Creative Center), plus `reddit.com` and `www.reddit.com`
    for `conversation-pulse`.
-4. In the desktop app, open this repository on branch
-   `claude/ecstatic-turing-ucxpah` (or a branch it's been merged into), so the skills load.
+4. In the desktop app, open this repository on the **main** branch, so the skills load
+   and update themselves automatically each time you open the project.
 5. Optional: sign in to TikTok in Chrome. Research works either way. Being logged in
    makes results more personal and avoids login pop-ups. It's **required only for
    `video-performance-review`** to read TikTok Studio.
