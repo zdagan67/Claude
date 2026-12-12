@@ -1,4 +1,85 @@
-# What to say when you don't love a gift - script (version 4, approved, teen audience)
+# What to say when you don't love a gift - script (version 5, approved, shaving open)
+_Reworked 2026-12-12 from his own idea: open while shaving, cut to a towel reveal, and end on
+a teaser for a news video. Built on version 4 below and its reviews, then reviewed in round 5._
+
+**Target length:** about 46 seconds (111 spoken words at about 2.5 words per second, plus the
+towel beat)
+**Promise to the viewer:** how to take a gift you don't love, without lying, and why it matters.
+
+| Time | Spoken (word for word) | On screen (text) | Shot |
+|---|---|---|---|
+| 0:00–0:04 | "Somebody asked me, 'What if I don't like a gift?'" | **What if I don't like my gift?** | Mirror shot: you shaving, white or blue button-up, tie on, towel over your shoulders |
+| 0:04–0:05 | "Good question." *(razor stroke)* | — | Same |
+| *(cut)* | — | — | — |
+| 0:05–0:09 | *(Towel comes down. Clean-shaven, tie straight.)* "My gift to you this Christmas. You're welcome." | **3 things to do when you don't love a gift** | Straight to camera, deadpan, then a grin |
+| 0:09–0:13 | "Okay buddy. You don't have to lie to be kind." | You don't have to lie to be kind | You |
+| 0:13–0:17 | "One: smile first. Your face answers before your mouth does." | 1. Smile first | You, a small smile |
+| 0:17–0:23 | "Two: thank them for the thought. 'Thank you for thinking of me.' That's always true." | 2. Thank them for the thought | You |
+| 0:23–0:27 | "Three: find one thing you really do like, and say it." | 3. Say one true thing | You |
+| 0:27–0:37 | "Here's why. People judge your character on the small stuff. How you take a gift shows how you'll treat them when it counts." | People judge your character on the small stuff | You, serious |
+| 0:37–0:46 | "Next video: Massachusetts wants to ban phones in school and social media under 14. Good idea? Follow so you don't miss it." | Next: phones in school | You |
+
+**Before you film:**
+- Keep the foam off your lips, so the first line is clear. If it still sounds muffled, record
+  the opening line again after shaving and lay it over the shot.
+- Towel over your shoulders and the tie tucked into your shirt while shaving, so neither gets wet.
+- Film the towel reveal as its own take, so the cut is clean.
+**Before you post (by Tuesday, December 15):** check whether the Massachusetts governor has
+signed the bill. If he has, change "wants to ban" to "just banned". Don't give a start date,
+since sources disagree. Then post the phones video within a day or two, as promised.
+**Caption:** "You don't have to lie to be kind. Save this for Christmas morning."
+**Hashtags:** #gentleman #dadadvice #dadsoftiktok #fyp
+**Sound:** your voice only, plus the real razor sound at the start. No music.
+**Kids on camera:** none.
+
+## Changes in version 5
+- **Opening:** a shaving mirror shot with the question on screen, then a cut to a towel reveal
+  (his idea). The dad joke moved to the reveal: "My gift to you this Christmas. You're welcome."
+- **Socks and the sock joke:** removed, since your hands are busy and the towel joke replaces it.
+- **Ending:** a teaser for a separate news video, in place of "Save this for Christmas morning"
+  (now in the caption). The news itself isn't covered here, so the video keeps one topic.
+
+## Objective read, round 5
+| Measure | This script | Research or brief | Source |
+|---|---|---|---|
+| Length | ~46 s | Not measurable | All reports |
+| Spoken words | 111 | — | — |
+| Hook | Question on screen and spoken, while shaving | Question hooks: 11 videos, median 2K; how-to promise: median 64K | Caption report |
+| How-to promise on screen | from 0:05 | the research suggests the first frame | Caption report |
+| Time to payoff | Steps done by 0:27; reason at 0:27–0:37 | Before the last 5 s | Writer's rules |
+| Call to action | "Follow" spoken; "Save this" in the caption | "Save this" posts: 44% save rate, one creator | Caption report |
+| News fact | Massachusetts bill sent to the governor Dec 10 | Pulse: check signing; sources conflict on start date | Pulse 2026-12-11 |
+
+- **Voice check:** "buddy", a dad joke, a reason given, no profanity: all match the voice profile.
+- **Unknown:** how the shaving open performs (not in the research); how teens respond.
+
+## Why it will work, round 5
+1. **The towel reveal is a visual payoff at 0:05,** with a joke right on it, so people get a
+   reason to keep watching through the cut.
+2. **Shaving in a shirt and tie is a "real dad" moment** that also says "Red Tie Dad" without
+   a word.
+3. **The teaser turns one video into two:** a reason to follow, and it brings the news topic in
+   without splitting this video.
+**Protect:** the towel joke; "You don't have to lie to be kind"; "Here's why."
+
+## Why it will fail, round 5
+1. **Serious (fixed in the notes):** foam can muffle the first line. Fix: foam off the lips, or
+   re-record the line.
+2. **Minor:** the how-to promise comes at 0:05, not the first frame, and question hooks were weak
+   in the sample. The shaving visual has to hold the first 5 seconds. Accepted, and the 3-second
+   drop will show it.
+3. **Minor:** the teaser commits you to a news video within a day or two, with facts that may
+   change. The pre-post check covers it.
+**What would change my mind:** a big drop before the towel reveal would mean the shaving open is too slow.
+
+## PM script decision, round 5
+**APPROVE.** The one serious point is fixed in the filming notes. The minor ones are accepted
+and testable. Film by Sunday, December 13; post by Tuesday, December 15; post the phones video
+within a day or two after.
+
+---
+
+## Version 4 (approved, replaced by version 5)
 _Reworked 2026-12-12 for the main audience in `brand/voice-profile.md`: teenagers looking for
 a role model, plus their parents. Built on versions 1–3 below and their 3 rounds of reviews,
 then reviewed again in round 4. Research dated 2026-12-11._
