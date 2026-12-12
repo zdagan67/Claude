@@ -203,7 +203,10 @@ const cmds=[
  ['Log what I sent','I sent these messages: \u2026','relationship-tracker',0,'Keeps follow-ups and results on track.'],
  ['Just a pitch','Pitch my next video.','video-idea-pitch',0,'An idea with hook, script, caption and hashtags.'],
  ['Poke holes in it','Argue against that video idea.','video-idea-critic',0,'The strongest honest case against.'],
- ['Neutral read','Give me the objective read on that idea.','video-idea-objective',0,'Verified, disputed and unknown, plus a test.']
+ ['Neutral read','Give me the objective read on that idea.','video-idea-objective',0,'Verified, disputed and unknown, plus a test.'],
+ ['Hone the script','Project manager, write and hone the script.','video-project-manager',0,'Writer, then objective, why it works and why it fails, at least 3 rounds.'],
+ ['Why it will work','Tell me why this script will work.','video-script-advocate',0,'The strongest honest case for the script.'],
+ ['Why it will fail','Tell me why this script will fail.','video-script-critic',0,'Where viewers swipe away, with the fixes.']
 ];
 document.getElementById('cmds').innerHTML=cmds.map(([t,say,sk,web,note],i)=>`<div class="c"><h3>${t}</h3><p class="tag">${note}</p><div class="say"><code>${say}</code><button data-copy="${say.replace(/"/g,'&quot;')}">Copy</button></div><p class="tag ${web?'web':''}">${web?'Needs Chrome · ':''}${sk}</p></div>`).join('');
 
@@ -213,6 +216,7 @@ document.getElementById('week').innerHTML=week.map(([d,t,on])=>`<div class="day 
 const classes=[
  ['Research','Needs Chrome',[['Niche research','tiktok-niche-research'],['Sound research','tiktok-sound-research'],['Caption research','tiktok-caption-research'],['Trend forecast','tiktok-trend-forecast'],['Conversation pulse','conversation-pulse'],['Product market scout','product-market-scout']]],
  ['Ideas','Works anywhere',[['Pitch','video-idea-pitch'],['Critic','video-idea-critic'],['Objective read','video-idea-objective']]],
+ ['Script','Honed over 3+ rounds',[['Script writer','video-script-writer'],['Objective read','video-script-objective'],['Why it will work','video-script-advocate'],['Why it will fail','video-script-critic']]],
  ['Decision','Equal authority',[['Project manager','video-project-manager'],['Performance reviewer','video-performance-review']]],
  ['Outreach','Claude drafts, you send',[['Community listener','community-listener'],['Reply writer','reply-writer'],['Collaborator scout','collaborator-scout'],['Opportunity scout','opportunity-scout'],['Outreach writer','outreach-writer'],['Media kit builder','media-kit-builder'],['Outreach critic','outreach-critic'],['Outreach manager','outreach-manager'],['Relationship tracker','relationship-tracker']]],
  ['Operations','Runs the schedule',[['Director of Production','director-of-production'],['Browsing guide','shared/tiktok-browsing.md']],1]

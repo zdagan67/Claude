@@ -27,7 +27,8 @@ Don't settle it quietly.
 | `tiktok-niche-research` | Top videos by views | yes (or the partial web fallback) |
 | `tiktok-sound-research` | Sounds of the "most relevant" videos | yes |
 | `tiktok-caption-research` | Captions, hooks, hashtags | yes |
-| `video-project-manager` | Runs pitch → critic → objective, then approves the filming brief | no |
+| `video-project-manager` | Runs pitch → critic → objective, then approves the filming brief; then hones the script over at least 3 rounds | no |
+| `video-script-writer`, `video-script-objective`, `video-script-advocate`, `video-script-critic` | The script team: writes the script from the week's research, then the neutral read, why it will work and why it will fail | no |
 | `video-performance-review` | 2-day and 7-day reviews; writes the binding rules | optional (TikTok Studio) |
 | `outreach-manager` | Runs the outreach team (listener, replies, scouts, writer, critic) and approves the week's messages | partly |
 | `relationship-tracker` | Logs outreach and writes the outreach binding rules | no |
@@ -82,6 +83,10 @@ Do these in order. Skip any step that isn't due, and say that you skipped it.
 5. **Next video:** if no approved brief is waiting to be filmed, run
    `video-project-manager`. If one is already waiting, don't make another. Remind the
    user to film it instead. At most **2 approved, unfilmed briefs** at a time.
+   **Script:** if an approved brief has no approved script yet, have
+   `video-project-manager` run its script stage on it, using this week's research
+   (at least 3 rounds: writer, then the objective read, why it will work and why it
+   will fail, then the PM's decision).
 6. **Outreach** (the Wednesday run, or any run where it's due): run `outreach-manager`. It
    puts replying to comments first, and holds off on new outreach until there are 5 posted
    videos. Ask `relationship-tracker` for follow-ups due.
@@ -98,6 +103,8 @@ Keep it to one screen:
 
 - **This week's video:** the approved brief's title and hook, and the link to its file.
   "Film by: <date>."
+- **This week's script:** the approved script's file, how many rounds it took, and its
+  top reason it will work and top remaining risk (or "script in progress").
 - **Results:** each review that ran, in one line: beat, met or missed, and the
   lesson.
 - **New rules:** any binding rule the performance reviewer added.
