@@ -4,7 +4,7 @@
 
 1. Install the **Claude desktop app** and the **Claude in Chrome** extension, and sign in to both.
 2. In the extension, allow `tiktok.com`, `www.tiktok.com`, `ads.tiktok.com`, `reddit.com` and `www.reddit.com`.
-3. Open this repository in the desktop app.
+3. Open this repository in the desktop app, on the **main** branch. It pulls the latest skills each time you open it, and the director pushes each week's work back.
 4. Optional: sign in to TikTok in Chrome (needed only so the performance reviewer can read your TikTok Studio).
 
 Full details and the browsing rules are in [`shared/tiktok-browsing.md`](shared/tiktok-browsing.md).

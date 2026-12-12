@@ -169,7 +169,7 @@ footer{color:var(--soft);font-size:13px}
 <section class="band">
 <div class="wrap">
 <h2>Where everything is saved</h2>
-<p class="lede">All in your GitHub repository, on branch <code>claude/ecstatic-turing-ucxpah</code>.</p>
+<p class="lede">All in your GitHub repository, on the <code>main</code> branch.</p>
 <div class="folders" id="folders"></div>
 </div>
 </section>
@@ -223,7 +223,7 @@ const classes=[
 ];
 document.getElementById('classes').innerHTML=classes.map(([h,sub,items,lead])=>`<div class="cls ${lead?'lead':''}"><h3>${h}</h3><p class="tag">${sub}</p><ul>${items.map(([n,c])=>`<li>${n}<br><code>${c}</code></li>`).join('')}</ul></div>`).join('');
 
-const setup=['Install the Claude desktop app and sign in','Install the Claude in Chrome extension and sign in with the same account','In the extension, allow tiktok.com, www.tiktok.com, ads.tiktok.com and reddit.com','Open your repository in the desktop app, on branch claude/ecstatic-turing-ucxpah','Optional: sign in to TikTok in Chrome, so the reviewer can read TikTok Studio','First run: say “Director, run the week.” and stay nearby for CAPTCHAs'];
+const setup=['Install the Claude desktop app and sign in','Install the Claude in Chrome extension and sign in with the same account','In the extension, allow tiktok.com, www.tiktok.com, ads.tiktok.com and reddit.com','Open your repository in the desktop app, on the main branch (it updates itself)','Optional: sign in to TikTok in Chrome, so the reviewer can read TikTok Studio','First run: say “Director, run the week.” and stay nearby for CAPTCHAs'];
 let done={};try{done=JSON.parse(localStorage.getItem('rtd-setup')||'{}')}catch(e){}
 const sEl=document.getElementById('setup');
 sEl.innerHTML=setup.map((t,i)=>`<li><label><input type="checkbox" id="s${i}" ${done['s'+i]?'checked':''}><span>${t}</span></label></li>`).join('');

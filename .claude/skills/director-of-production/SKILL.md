@@ -91,7 +91,31 @@ Do these in order. Skip any step that isn't due, and say that you skipped it.
    puts replying to comments first, and holds off on new outreach until there are 5 posted
    videos. Ask `relationship-tracker` for follow-ups due.
 7. **Update the board** and save it.
-8. **Brief the user** (below).
+8. **Save the week to GitHub** (below), so the work is backed up and can be read from
+   any device or session.
+9. **Brief the user** (below).
+
+## Saving the week to GitHub
+
+Do this at the end of every run, even a partial one. Work on the **main** branch only.
+
+1. Check you're on `main` (`git rev-parse --abbrev-ref HEAD`). If not, don't switch
+   branches yourself: tell the user and skip this step.
+2. Bring in anything new first: `git pull --rebase --autostash origin main`. If that
+   fails (a conflict, or no connection), stop, leave the files as they are, and tell the
+   user. Never force-push and never delete anything to make it work.
+3. Stage **only** these folders, if they exist: `production/`, `research/`, `ideas/`,
+   `scripts/` and `performance/`. Use `git add -- <folder>` for each one. Never `git add -A`.
+   - **Leave `outreach/` out.** This repository is **public**, and the outreach files
+     hold real people's names, messages and contact details. Keep them on the computer
+     only, unless the user says to push them.
+   - Never stage `.env` files, keys, passwords, cookies or browser data, even inside
+     those folders. If one turns up there, leave it unstaged and tell the user.
+4. If nothing is staged, say "nothing new to save" and skip the rest.
+5. Commit with a message like `Weekly run YYYY-MM-DD: <what ran>`, then
+   `git push origin main`. If the push is rejected, pull with rebase once more and push
+   again. If it still fails, tell the user, and note it under **Blockers** on the board.
+6. In the briefing, say what was saved, or why it wasn't.
 
 If a browser skill can't run (Claude in Chrome isn't connected, or there's a CAPTCHA
 the user isn't around to solve), carry on with the rest. Mark the step as
