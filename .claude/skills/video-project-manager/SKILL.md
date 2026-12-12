@@ -38,6 +38,18 @@ as you**:
 
 If the files don't exist yet, no video has been reviewed. Say so and carry on.
 
+## Round 0a2: Check the voice profile
+
+`voice-profile-builder` is a worker on your team. Before the script stage, check
+`brand/voice-profile.md`:
+- **Missing, or marked "draft":** run `voice-profile-builder`. It needs the user for a
+  short interview and a few of his real transcripts. If he isn't around, carry on without
+  it and list "build the voice profile" in the user's to-do list.
+- **Older than 90 days, or 5 or more videos posted since its date:** run it again to
+  update it.
+- **The user says the scripts don't sound like him:** run it again, with the lines he
+  flagged as examples of what doesn't sound like him.
+
 ## Round 0b: Read the research
 
 Read the newest `tiktok-niche-research`, `tiktok-sound-research` and

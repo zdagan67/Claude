@@ -20,6 +20,12 @@ exist (written by `video-performance-review`). **Binding rules** there are
 mandatory, and **lessons** are strong guidance. The script must follow every binding
 rule. List each rule's ID at the end of the script and say how the script follows it.
 
+## Sound like him
+
+Read `brand/voice-profile.md` (from `voice-profile-builder`) if it exists, and follow it:
+his sentence length, openers, sign-offs, phrases he uses and words he never says. If it's
+missing, say so and use the brand description above.
+
 ## 1. Gather what the director ran this week
 
 Read, newest first:

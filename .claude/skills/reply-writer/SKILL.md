@@ -15,6 +15,10 @@ exists, offer to run `community-listener`.
 
 ## Voice
 
+Read `brand/voice-profile.md` (from `voice-profile-builder`) first, if it exists. Its
+"Captions and replies" section wins over the general notes below where they differ.
+
+
 Red Tie Dad's replies sound like a kind, steady dad. Warm, brief, specific, and a
 little humor when it fits. Follow these:
 - **1–2 sentences.** Use the commenter's own words back to them.

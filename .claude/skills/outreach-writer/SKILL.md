@@ -14,6 +14,11 @@ The approved targets in the newest `outreach/plan-*.md`, or targets the user nam
 plus their rows in `outreach/prospects.csv`. Read the target's recent videos or
 episodes (titles and captions) so the message can mention something real.
 
+## Sound like him
+
+Read `brand/voice-profile.md` (from `voice-profile-builder`) if it exists, and write every
+message in his written voice.
+
 ## What a good message has
 
 1. **A specific, true opening:** one real thing about their work ("Your 'first

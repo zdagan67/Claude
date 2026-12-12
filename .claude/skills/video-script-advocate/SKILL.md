@@ -38,7 +38,8 @@ Go through the script in order and keep only the strengths that really apply:
   visible step, a small surprise). Point to the line.
 - **Payoff:** that it lands before the last 5 seconds and pays off the hook's promise.
 - **Voice and delivery:** where it sounds like Red Tie Dad, calm and warm, and
-  where the lines are easy to say on camera.
+  where the lines are easy to say on camera. Check it against `brand/voice-profile.md`
+  if it exists, and quote the profile.
 - **Length and pace:** words per second and total length against the research.
 - **Shareability:** who would send this to whom, and the line that makes them do it.
 - **Saves and comments:** what makes someone save it or answer the call to action.

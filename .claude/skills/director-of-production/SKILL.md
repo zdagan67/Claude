@@ -29,6 +29,8 @@ Don't settle it quietly.
 | `tiktok-caption-research` | Captions, hooks, hashtags | yes |
 | `video-project-manager` | Runs pitch → critic → objective, then approves the filming brief; then hones the script over at least 3 rounds | no |
 | `video-script-writer`, `video-script-objective`, `video-script-advocate`, `video-script-critic` | The script team: writes the script from the week's research, then the neutral read, why it will work and why it will fail | no |
+| `voice-profile-builder` | Worker on the video team: Red Tie Dad's voice profile, which every writer follows (the PM decides when to update it) | optional |
+| `distribution-manager` | Runs the distribution team (`content-repurposer`) and approves each week's Reels, Shorts, Facebook and Pinterest versions | no |
 | `video-performance-review` | 2-day and 7-day reviews; writes the binding rules | optional (TikTok Studio) |
 | `outreach-manager` | Runs the outreach team (listener, replies, scouts, writer, critic) and approves the week's messages | partly |
 | `relationship-tracker` | Logs outreach and writes the outreach binding rules | no |
@@ -52,9 +54,9 @@ _Updated YYYY-MM-DD_
 | Performance lessons | … | after each 7-day review |
 
 ## Pipeline
-| Idea | Status | Brief approved | Posted | 2-day review | 7-day review |
-|---|---|---|---|---|---|
-| <ideas/file> | pitching / approved / filming / posted / reviewed / dropped | date | date + link | due/done | due/done |
+| Idea | Status | Brief approved | Script | Posted | 2-day review | 7-day review | Repurposed |
+|---|---|---|---|---|---|---|---|
+| <ideas/file> | pitching / approved / filming / posted / reviewed / dropped | date | round N / approved | date + link | due/done | due/done | platforms / no |
 
 ## Blockers
 - …
@@ -87,13 +89,15 @@ Do these in order. Skip any step that isn't due, and say that you skipped it.
    `video-project-manager` run its script stage on it, using this week's research
    (at least 3 rounds: writer, then the objective read, why it will work and why it
    will fail, then the PM's decision).
-6. **Outreach** (the Wednesday run, or any run where it's due): run `outreach-manager`. It
+6. **Distribution:** if any posted video isn't repurposed yet, run `distribution-manager`.
+   It picks at most 2 videos a week and hands the user a "Post these" list.
+7. **Outreach** (the Wednesday run, or any run where it's due): run `outreach-manager`. It
    puts replying to comments first, and holds off on new outreach until there are 5 posted
    videos. Ask `relationship-tracker` for follow-ups due.
-7. **Update the board** and save it.
-8. **Save the week to GitHub** (below), so the work is backed up and can be read from
+8. **Update the board** and save it.
+9. **Save the week to GitHub** (below), so the work is backed up and can be read from
    any device or session.
-9. **Brief the user** (below).
+10. **Brief the user** (below).
 
 ## Saving the week to GitHub
 
@@ -105,7 +109,7 @@ Do this at the end of every run, even a partial one. Work on the **main** branch
    fails (a conflict, or no connection), stop, leave the files as they are, and tell the
    user. Never force-push and never delete anything to make it work.
 3. Stage **only** these folders, if they exist: `production/`, `research/`, `ideas/`,
-   `scripts/` and `performance/`. Use `git add -- <folder>` for each one. Never `git add -A`.
+   `scripts/`, `performance/`, `distribution/` and `brand/`. Use `git add -- <folder>` for each one. Never `git add -A`.
    - **Leave `outreach/` out.** This repository is **public**, and the outreach files
      hold real people's names, messages and contact details. Keep them on the computer
      only, unless the user says to push them.
@@ -129,6 +133,8 @@ Keep it to one screen:
   "Film by: <date>."
 - **This week's script:** the approved script's file, how many rounds it took, and its
   top reason it will work and top remaining risk (or "script in progress").
+- **Post these:** the distribution manager's list of Reels, Shorts and pins to post this
+  week, with the day for each.
 - **Results:** each review that ran, in one line: beat, met or missed, and the
   lesson.
 - **New rules:** any binding rule the performance reviewer added.
