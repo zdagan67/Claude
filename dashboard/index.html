@@ -263,6 +263,7 @@ const cmds=[
  ['Why it will work','Tell me why this script will work.','video-script-advocate',0,'The strongest honest case for the script.'],
  ['Why it will fail','Tell me why this script will fail.','video-script-critic',0,'Where viewers swipe away, with the fixes.'],
  ['Cross-post my video','Distribution manager, what should I cross-post?','distribution-manager',0,'Reels, Shorts and Pinterest versions, ready to paste.'],
+ ['This week\u2019s daily posts','Distribution manager, make this week\u2019s daily posts.','distribution-manager + daily-post-maker',0,'7 picture posts on the week\u2019s topic, ready to post.'],
  ['Build my voice profile','Build my voice profile.','voice-profile-builder',0,'A short interview plus your real transcripts, so scripts sound like you.']
 ];
 const card=([t,say,sk,web,note])=>`<div class="c"><h3>${t}</h3><p class="tag">${note}</p><div class="say"><code>${say}</code><button data-copy="${say.replace(/"/g,'&quot;')}">Copy</button></div><p class="tag ${web?'web':''}">${web?'Needs Chrome · ':''}${sk}</p></div>`;
@@ -294,7 +295,8 @@ const teams=[
   ['2-day and 7-day reviews','Real numbers against the plan'],
   ['Lessons and rules','What every skill must follow next time']],1],
  ['Distribution','Distribution manager','Picks 2 videos a week and approves every version',[
-  ['Content repurposer','Reels, Shorts, Facebook, Pinterest and newsletter versions']]],
+  ['Content repurposer','Reels, Shorts, Facebook, Pinterest and newsletter versions'],
+  ['Daily post maker','A picture post a day on the week\u2019s topic, quotes checked']]],
  ['Outreach','Outreach manager','Picks the week’s targets and approves every message',[
   ['Community listener','What your comments are saying'],
   ['Reply writer','Replies for you to post'],
